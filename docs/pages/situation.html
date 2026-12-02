@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Situation page – Carers UK prototype 2</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/theme.css">
+</head>
+<body class="page-situation">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Prototype navigator (replaces Carers UK's own header, navigation and breadcrumbs, R01) -->
+  <header class="sticky site-header proto-nav">
+    <!-- Two tabs: the five big improvements and the quick wins (R08) -->
+    <div class="proto-tabs">
+      <div class="container">
+        <nav aria-label="Prototype sets">
+          <a href="../index.html" data-tab-link="big">Big improvements</a>
+          <a href="../quick-wins.html" data-tab-link="qw">Quick wins</a>
+        </nav>
+      </div>
+    </div>
+    <div class="container proto-nav-row">
+      <a class="proto-home" href="../index.html" aria-label="Carers UK prototypes, overview"><span class="proto-logo" aria-hidden="true"></span>carers<b>uk</b> <span>prototypes</span></a>
+      <nav aria-label="Prototypes" data-set="big">
+        <ul class="proto-links">
+          <li><a href="../index.html" data-proto="index">Overview</a></li>
+          <li><a href="../pages/am-i-a-carer.html" data-proto="am-i-a-carer"><span class="n">1</span> Am I a carer?</a></li>
+          <li><a href="../pages/home.html" data-proto="home"><span class="n">2</span> Start here</a></li>
+          <li class="sub"><a href="../pages/situation.html" data-proto="situation">Situation</a></li>
+          <li class="sub"><a href="../pages/search.html" data-proto="search search-config">Search</a></li>
+          <li><a href="../pages/spot-a-carer.html" data-proto="spot-a-carer"><span class="n">3</span> Spot a carer</a></li>
+          <li><a href="../pages/campaigns.html" data-proto="campaigns"><span class="n">4</span> Campaigns</a></li>
+          <li class="sub"><a href="../pages/campaign.html" data-proto="campaign">Campaign</a></li>
+          <li><a href="../pages/carers-rights-day.html" data-proto="carers-rights-day"><span class="n">5</span> Campaign days</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Quick wins" data-set="qw" hidden>
+        <ul class="proto-links">
+          <li><a href="../quick-wins.html" data-proto="quick-wins">Overview</a></li>
+          <li class="qw-jump-li"><label class="qw-jump"><span>Quick win</span><select data-qw-jump aria-label="Go to a quick win"></select></label></li>
+        </ul>
+        <ul class="qw-seq" hidden>
+          <li><a href="../pages/qw-01.html" data-proto="qw-01">QW1 Who is a carer?</a></li>
+          <li><a href="../pages/qw-02.html" data-proto="qw-02">QW2 You might be a carer</a></li>
+          <li><a href="../pages/qw-03.html" data-proto="qw-03">QW3 Recognition stories</a></li>
+          <li><a href="../pages/qw-04.html" data-proto="qw-04">QW4 Tell your GP</a></li>
+          <li><a href="../pages/qw-05.html" data-proto="qw-05">QW5 Share the message</a></li>
+          <li><a href="../pages/qw-06.html" data-proto="qw-06">QW6 One result per page</a></li>
+          <li><a href="../pages/qw-07.html" data-proto="qw-07">QW7 Everyday words</a></li>
+          <li><a href="../pages/qw-08.html" data-proto="qw-08">QW8 Campaign status</a></li>
+          <li><a href="../pages/qw-09.html" data-proto="qw-09">QW9 What you can do</a></li>
+          <li><a href="../pages/qw-10.html" data-proto="qw-10">QW10 Email your MP</a></li>
+          <li><a href="../pages/qw-11.html" data-proto="qw-11">QW11 Organisation sign-up</a></li>
+          <li><a href="../pages/qw-12.html" data-proto="qw-12">QW12 Short sign-up</a></li>
+          <li><a href="../pages/qw-13.html" data-proto="qw-13">QW13 Downloads explained</a></li>
+          <li><a href="../pages/qw-14.html" data-proto="qw-14">QW14 Better sharing</a></li>
+          <li><a href="../pages/qw-15.html" data-proto="qw-15">QW15 Shorter join</a></li>
+          <li><a href="../pages/qw-16.html" data-proto="qw-16">QW16 Two carer numbers</a></li>
+          <li><a href="../pages/qw-17.html" data-proto="qw-17">QW17 Tidy-ups</a></li>
+
+        </ul>
+      </nav>
+      <!-- Notes switch (R02) -->
+      <button type="button" class="notes-toggle" role="switch" aria-checked="false" data-notes-toggle>
+        <span class="notes-track" aria-hidden="true"><span class="notes-thumb"></span></span>
+        <span class="notes-label">Notes off</span>
+      </button>
+    </div>
+  </header>
+
+
+  <main id="main">
+    <aside class="proposal" aria-label="About this page">
+      <div class="container">
+        <p class="proposal-eyebrow">Prototype 2 · Situation page</p>
+        <div class="proposal-grid">
+          <div>
+            <h2>What we're proposing</h2>
+            <p>One template for each situation on the homepage. It describes the situation in the words people use, asks "Is this you?" with a short list to tick, and says plainly that this is caring. Then three first steps, the guides that matter most, and a story from someone in the same position.</p>
+          </div>
+          <div>
+            <h2>Why</h2>
+            <p>The stories Carers UK published for Carers Rights Day all describe the same thing: people saw what they did as being a daughter, a partner, a neighbour. Anne writes that she was sure she wasn't a carer. A page that starts from the relationship, not the label, meets people where they are, and gives search engines a page to show for "looking after my mum".</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="page-head sit-head">
+      <div class="container sit-head-grid">
+        <div>
+          <span class="eyebrow" data-sit-short>Helping a parent</span>
+          <h1 data-sit-label>My mum or dad needs more help</h1>
+          <p class="lead" data-sit-intro></p>
+        </div>
+        <div class="wf-placeholder ratio-4-3" data-photo="situation">Photograph 4:3</div>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- Situation switcher, for review -->
+      <div class="field sit-switch"><label for="sit-pick">Show another situation</label><select id="sit-pick" data-sit-pick></select></div>
+
+      <div class="split">
+        <div>
+          <!-- Is this you? (R21) -->
+          <section class="panel is-this-you" aria-labelledby="iy-title">
+            <h2 id="iy-title">Is this you?</h2>
+            <p class="muted">Tick any that sound familiar.</p>
+            <ul class="tick-list" data-sit-signs></ul>
+            <div class="iy-result" data-iy-result aria-live="polite" hidden>
+              <p><strong>That's caring.</strong> <span data-iy-text></span></p>
+              <a class="btn btn-sm" href="am-i-a-carer.html" data-sit-check>See what it means for you</a>
+            </div>
+            <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Ticking even one item shows the message. Nothing is stored. The button opens the check with the first question already answered.</p>
+          </section>
+
+          <!-- First steps -->
+          <section aria-labelledby="fs-title">
+            <h2 id="fs-title">Three first steps</h2>
+            <ol class="how-list" data-sit-steps></ol>
+          </section>
+
+          <section aria-labelledby="g-title">
+            <h2 id="g-title">Guides for you</h2>
+            <ul class="guide-list" data-sit-guides></ul>
+          </section>
+        </div>
+
+        <aside class="stack">
+          <figure class="panel sit-story">
+            <div class="wf-placeholder ratio-4-3" data-photo="story">Carer's photograph</div>
+            <blockquote data-sit-quote></blockquote>
+            <figcaption><b data-sit-name></b><span class="small muted" data-sit-note></span></figcaption>
+          </figure>
+          <div class="panel surface">
+            <h3 class="h4">Not quite you?</h3>
+            <ul class="hub-links" data-sit-others></ul>
+          </div>
+          <p class="wf-note query" data-note="2"><span class="wf-note-label">Open question</span>Several stories don't have a quote on the site yet. Can the stories team add a one-line pull quote to each, so they can be reused here?</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- Prototype pager (replaces Carers UK's own footer, R03) -->
+  <footer class="proto-footer">
+    <div class="container">
+      <nav class="proto-pager" aria-label="Previous and next prototype" data-proto-pager></nav>
+      <p class="wf-meta">Photography © Carers UK</p>
+    </div>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/wireframe.js"></script>
+  <script src="../js/photos.js"></script>
+</body>
+</html>

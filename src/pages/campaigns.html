@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campaign action centre – Carers UK prototype 4</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body class="page-campaigns">
+  <!-- @@include header.html -->
+
+  <main id="main">
+    <aside class="proposal" aria-label="About this prototype">
+      <div class="container">
+        <p class="proposal-eyebrow">Prototype 4 · Campaign action centre</p>
+        <div class="proposal-grid">
+          <div>
+            <h2>What we're proposing</h2>
+            <p>One place to see every campaign, whether it's live, coming up or finished, where it has got to, and what someone can do about it in the next five minutes. Filter by the kind of action you want to take. Each card leads to a <a href="campaign.html">campaign page</a> with a tracker, the asks and their status, and actions built into the page: email your MP, add your organisation, share your experience.</p>
+            <p>A three-field sign-up replaces the embedded form for campaign updates.</p>
+          </div>
+          <div>
+            <h2>Why</h2>
+            <p>The campaigns page lists ten campaigns and programmes with "Find out more" links, and doesn't say which are live. On 2 December it still said Carers Rights Day "is taking place on Thursday 19 November". The protected characteristic campaign page still refers to Vision 2025, and its only action is to email the policy team.</p>
+            <p>The Health Bill campaign asks organisations to sign up through a SurveyMonkey form and gives individuals no action at all. The Carers Rights Day guidance on politicians sends people to writetothem.com to find their MP.</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="page-head camp-head">
+      <div class="container">
+        <span class="eyebrow">Campaign with us</span>
+        <h1>Change things for carers</h1>
+        <p class="lead">Carers' voices change laws. Pick a campaign and take an action: most take less than five minutes.</p>
+        <div class="camp-stats">
+          <div><b data-total-actions>0</b><span>actions taken this year</span></div>
+          <div><b data-live-count>0</b><span>live campaigns</span></div>
+          <div><b>[n]</b><span>wins this year</span></div>
+        </div>
+        <p class="small muted">Figures are sample data.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- Filters (R41) -->
+      <div class="camp-filters">
+        <fieldset>
+          <legend>Show</legend>
+          <div class="seg" role="group" aria-label="Campaign status" data-camp-status>
+            <button type="button" aria-pressed="true" data-v="all">All</button>
+            <button type="button" aria-pressed="false" data-v="live">Live</button>
+            <button type="button" aria-pressed="false" data-v="coming">Coming up</button>
+            <button type="button" aria-pressed="false" data-v="ended">Finished</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>I'd like to</legend>
+          <div class="chip-set" data-camp-action></div>
+        </fieldset>
+      </div>
+      <p class="result-count" aria-live="polite"><strong data-camp-count></strong></p>
+      <ul class="camp-grid" data-camp-grid></ul>
+      <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Status comes from dates set in the CMS: a campaign moves from Coming up to Live to Finished on its own, so the page never says an event "is taking place" after it has happened.</p>
+      <p class="wf-note query" data-note="2"><span class="wf-note-label">Open question</span>Which campaigns are live today? We've marked them from what the pages say. The Big Conversation on Care and the action counts need confirming.</p>
+
+      <!-- Sign-up (R46) -->
+      <section class="panel signup-band" aria-labelledby="su-title">
+        <div>
+          <h2 id="su-title">Get campaign updates</h2>
+          <p>We'll email you when there's something you can do. No more than twice a month.</p>
+        </div>
+        <form data-confirm="su-done" id="su-form" class="signup-form">
+          <div class="field"><label for="su-name">First name <span class="req">*</span></label><input type="text" id="su-name" autocomplete="given-name" required data-error="Please tell us your first name."></div>
+          <div class="field"><label for="su-email">Email <span class="req">*</span></label><input type="email" id="su-email" autocomplete="email" required data-error="Please enter an email address."></div>
+          <div class="field"><label for="su-pc">Postcode</label><input type="text" id="su-pc" autocomplete="postal-code"><span class="field-hint">So we can tell you when your MP is involved</span></div>
+          <button type="submit" class="btn">Sign up</button>
+        </form>
+        <div class="confirm" id="su-done" hidden><h3>You're signed up</h3><p>Thanks, <b data-echo="su-name">there</b>. Check your inbox to confirm.</p></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

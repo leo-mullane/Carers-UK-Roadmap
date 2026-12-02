@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campaign action centre – Carers UK prototype 4</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/theme.css">
+</head>
+<body class="page-campaigns">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Prototype navigator (replaces Carers UK's own header, navigation and breadcrumbs, R01) -->
+  <header class="sticky site-header proto-nav">
+    <!-- Two tabs: the five big improvements and the quick wins (R08) -->
+    <div class="proto-tabs">
+      <div class="container">
+        <nav aria-label="Prototype sets">
+          <a href="../index.html" data-tab-link="big">Big improvements</a>
+          <a href="../quick-wins.html" data-tab-link="qw">Quick wins</a>
+        </nav>
+      </div>
+    </div>
+    <div class="container proto-nav-row">
+      <a class="proto-home" href="../index.html" aria-label="Carers UK prototypes, overview"><span class="proto-logo" aria-hidden="true"></span>carers<b>uk</b> <span>prototypes</span></a>
+      <nav aria-label="Prototypes" data-set="big">
+        <ul class="proto-links">
+          <li><a href="../index.html" data-proto="index">Overview</a></li>
+          <li><a href="../pages/am-i-a-carer.html" data-proto="am-i-a-carer"><span class="n">1</span> Am I a carer?</a></li>
+          <li><a href="../pages/home.html" data-proto="home"><span class="n">2</span> Start here</a></li>
+          <li class="sub"><a href="../pages/situation.html" data-proto="situation">Situation</a></li>
+          <li class="sub"><a href="../pages/search.html" data-proto="search search-config">Search</a></li>
+          <li><a href="../pages/spot-a-carer.html" data-proto="spot-a-carer"><span class="n">3</span> Spot a carer</a></li>
+          <li><a href="../pages/campaigns.html" data-proto="campaigns"><span class="n">4</span> Campaigns</a></li>
+          <li class="sub"><a href="../pages/campaign.html" data-proto="campaign">Campaign</a></li>
+          <li><a href="../pages/carers-rights-day.html" data-proto="carers-rights-day"><span class="n">5</span> Campaign days</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Quick wins" data-set="qw" hidden>
+        <ul class="proto-links">
+          <li><a href="../quick-wins.html" data-proto="quick-wins">Overview</a></li>
+          <li class="qw-jump-li"><label class="qw-jump"><span>Quick win</span><select data-qw-jump aria-label="Go to a quick win"></select></label></li>
+        </ul>
+        <ul class="qw-seq" hidden>
+          <li><a href="../pages/qw-01.html" data-proto="qw-01">QW1 Who is a carer?</a></li>
+          <li><a href="../pages/qw-02.html" data-proto="qw-02">QW2 You might be a carer</a></li>
+          <li><a href="../pages/qw-03.html" data-proto="qw-03">QW3 Recognition stories</a></li>
+          <li><a href="../pages/qw-04.html" data-proto="qw-04">QW4 Tell your GP</a></li>
+          <li><a href="../pages/qw-05.html" data-proto="qw-05">QW5 Share the message</a></li>
+          <li><a href="../pages/qw-06.html" data-proto="qw-06">QW6 One result per page</a></li>
+          <li><a href="../pages/qw-07.html" data-proto="qw-07">QW7 Everyday words</a></li>
+          <li><a href="../pages/qw-08.html" data-proto="qw-08">QW8 Campaign status</a></li>
+          <li><a href="../pages/qw-09.html" data-proto="qw-09">QW9 What you can do</a></li>
+          <li><a href="../pages/qw-10.html" data-proto="qw-10">QW10 Email your MP</a></li>
+          <li><a href="../pages/qw-11.html" data-proto="qw-11">QW11 Organisation sign-up</a></li>
+          <li><a href="../pages/qw-12.html" data-proto="qw-12">QW12 Short sign-up</a></li>
+          <li><a href="../pages/qw-13.html" data-proto="qw-13">QW13 Downloads explained</a></li>
+          <li><a href="../pages/qw-14.html" data-proto="qw-14">QW14 Better sharing</a></li>
+          <li><a href="../pages/qw-15.html" data-proto="qw-15">QW15 Shorter join</a></li>
+          <li><a href="../pages/qw-16.html" data-proto="qw-16">QW16 Two carer numbers</a></li>
+          <li><a href="../pages/qw-17.html" data-proto="qw-17">QW17 Tidy-ups</a></li>
+
+        </ul>
+      </nav>
+      <!-- Notes switch (R02) -->
+      <button type="button" class="notes-toggle" role="switch" aria-checked="false" data-notes-toggle>
+        <span class="notes-track" aria-hidden="true"><span class="notes-thumb"></span></span>
+        <span class="notes-label">Notes off</span>
+      </button>
+    </div>
+  </header>
+
+
+  <main id="main">
+    <aside class="proposal" aria-label="About this prototype">
+      <div class="container">
+        <p class="proposal-eyebrow">Prototype 4 · Campaign action centre</p>
+        <div class="proposal-grid">
+          <div>
+            <h2>What we're proposing</h2>
+            <p>One place to see every campaign, whether it's live, coming up or finished, where it has got to, and what someone can do about it in the next five minutes. Filter by the kind of action you want to take. Each card leads to a <a href="campaign.html">campaign page</a> with a tracker, the asks and their status, and actions built into the page: email your MP, add your organisation, share your experience.</p>
+            <p>A three-field sign-up replaces the embedded form for campaign updates.</p>
+          </div>
+          <div>
+            <h2>Why</h2>
+            <p>The campaigns page lists ten campaigns and programmes with "Find out more" links, and doesn't say which are live. On 2 December it still said Carers Rights Day "is taking place on Thursday 19 November". The protected characteristic campaign page still refers to Vision 2025, and its only action is to email the policy team.</p>
+            <p>The Health Bill campaign asks organisations to sign up through a SurveyMonkey form and gives individuals no action at all. The Carers Rights Day guidance on politicians sends people to writetothem.com to find their MP.</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="page-head camp-head">
+      <div class="container">
+        <span class="eyebrow">Campaign with us</span>
+        <h1>Change things for carers</h1>
+        <p class="lead">Carers' voices change laws. Pick a campaign and take an action: most take less than five minutes.</p>
+        <div class="camp-stats">
+          <div><b data-total-actions>0</b><span>actions taken this year</span></div>
+          <div><b data-live-count>0</b><span>live campaigns</span></div>
+          <div><b>[n]</b><span>wins this year</span></div>
+        </div>
+        <p class="small muted">Figures are sample data.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- Filters (R41) -->
+      <div class="camp-filters">
+        <fieldset>
+          <legend>Show</legend>
+          <div class="seg" role="group" aria-label="Campaign status" data-camp-status>
+            <button type="button" aria-pressed="true" data-v="all">All</button>
+            <button type="button" aria-pressed="false" data-v="live">Live</button>
+            <button type="button" aria-pressed="false" data-v="coming">Coming up</button>
+            <button type="button" aria-pressed="false" data-v="ended">Finished</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>I'd like to</legend>
+          <div class="chip-set" data-camp-action></div>
+        </fieldset>
+      </div>
+      <p class="result-count" aria-live="polite"><strong data-camp-count></strong></p>
+      <ul class="camp-grid" data-camp-grid></ul>
+      <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Status comes from dates set in the CMS: a campaign moves from Coming up to Live to Finished on its own, so the page never says an event "is taking place" after it has happened.</p>
+      <p class="wf-note query" data-note="2"><span class="wf-note-label">Open question</span>Which campaigns are live today? We've marked them from what the pages say. The Big Conversation on Care and the action counts need confirming.</p>
+
+      <!-- Sign-up (R46) -->
+      <section class="panel signup-band" aria-labelledby="su-title">
+        <div>
+          <h2 id="su-title">Get campaign updates</h2>
+          <p>We'll email you when there's something you can do. No more than twice a month.</p>
+        </div>
+        <form data-confirm="su-done" id="su-form" class="signup-form">
+          <div class="field"><label for="su-name">First name <span class="req">*</span></label><input type="text" id="su-name" autocomplete="given-name" required data-error="Please tell us your first name."></div>
+          <div class="field"><label for="su-email">Email <span class="req">*</span></label><input type="email" id="su-email" autocomplete="email" required data-error="Please enter an email address."></div>
+          <div class="field"><label for="su-pc">Postcode</label><input type="text" id="su-pc" autocomplete="postal-code"><span class="field-hint">So we can tell you when your MP is involved</span></div>
+          <button type="submit" class="btn">Sign up</button>
+        </form>
+        <div class="confirm" id="su-done" hidden><h3>You're signed up</h3><p>Thanks, <b data-echo="su-name">there</b>. Check your inbox to confirm.</p></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Prototype pager (replaces Carers UK's own footer, R03) -->
+  <footer class="proto-footer">
+    <div class="container">
+      <nav class="proto-pager" aria-label="Previous and next prototype" data-proto-pager></nav>
+      <p class="wf-meta">Photography © Carers UK</p>
+    </div>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/wireframe.js"></script>
+  <script src="../js/photos.js"></script>
+</body>
+</html>

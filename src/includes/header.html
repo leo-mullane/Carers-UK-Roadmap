@@ -1,0 +1,43 @@
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Prototype navigator (replaces Carers UK's own header, navigation and breadcrumbs, R01) -->
+  <header class="sticky site-header proto-nav">
+    <!-- Two tabs: the five big improvements and the quick wins (R08) -->
+    <div class="proto-tabs">
+      <div class="container">
+        <nav aria-label="Prototype sets">
+          <a href="~/index.html" data-tab-link="big">Big improvements</a>
+          <a href="~/quick-wins.html" data-tab-link="qw">Quick wins</a>
+        </nav>
+      </div>
+    </div>
+    <div class="container proto-nav-row">
+      <a class="proto-home" href="~/index.html" aria-label="Carers UK prototypes, overview"><span class="proto-logo" aria-hidden="true"></span>carers<b>uk</b> <span>prototypes</span></a>
+      <nav aria-label="Prototypes" data-set="big">
+        <ul class="proto-links">
+          <li><a href="~/index.html" data-proto="index">Overview</a></li>
+          <li><a href="~/pages/am-i-a-carer.html" data-proto="am-i-a-carer"><span class="n">1</span> Am I a carer?</a></li>
+          <li><a href="~/pages/home.html" data-proto="home"><span class="n">2</span> Start here</a></li>
+          <li class="sub"><a href="~/pages/situation.html" data-proto="situation">Situation</a></li>
+          <li class="sub"><a href="~/pages/search.html" data-proto="search search-config">Search</a></li>
+          <li><a href="~/pages/spot-a-carer.html" data-proto="spot-a-carer"><span class="n">3</span> Spot a carer</a></li>
+          <li><a href="~/pages/campaigns.html" data-proto="campaigns"><span class="n">4</span> Campaigns</a></li>
+          <li class="sub"><a href="~/pages/campaign.html" data-proto="campaign">Campaign</a></li>
+          <li><a href="~/pages/carers-rights-day.html" data-proto="carers-rights-day"><span class="n">5</span> Campaign days</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Quick wins" data-set="qw" hidden>
+        <ul class="proto-links">
+          <li><a href="~/quick-wins.html" data-proto="quick-wins">Overview</a></li>
+          <li class="qw-jump-li"><label class="qw-jump"><span>Quick win</span><select data-qw-jump aria-label="Go to a quick win"></select></label></li>
+        </ul>
+        <ul class="qw-seq" hidden>
+          <!-- @@include qw-links.html -->
+        </ul>
+      </nav>
+      <!-- Notes switch (R02) -->
+      <button type="button" class="notes-toggle" role="switch" aria-checked="false" data-notes-toggle>
+        <span class="notes-track" aria-hidden="true"><span class="notes-thumb"></span></span>
+        <span class="notes-label">Notes off</span>
+      </button>
+    </div>
+  </header>

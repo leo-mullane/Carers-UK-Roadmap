@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search – Carers UK prototype 2</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body class="page-search">
+  <!-- @@include header.html -->
+
+  <main id="main">
+    <aside class="proposal" aria-label="About this page">
+      <div class="container">
+        <p class="proposal-eyebrow">Prototype 2 · Search that understands everyday words</p>
+        <div class="proposal-grid">
+          <div>
+            <h2>What we're proposing</h2>
+            <p>Site search that understands the words people use before they use the word "carer". "Looking after my mum" finds caring help for parents and recommends the check. It shows each page once rather than once per nation, puts help pages above news and PDFs, corrects spelling, and lets people filter by topic, who they care for and nation, with counts that update as they go.</p>
+            <p>It's the same engine behind the typeahead on the homepage. Ranking, synonyms and recommended results are all settings; <a href="search-config.html">see how search is configured</a>.</p>
+          </div>
+          <div>
+            <h2>Why</h2>
+            <p>On the live site, "am I a carer" and "looking after my mum" both report 3,787 results. The first page for "looking after my mum" lists "Looking after yourself", "Looking after your body" and "Looking after someone guide" four times each, once for each nation, before anything about parents. The result count runs into the query ("Found 3787 results foram i a carer").</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="page-head">
+      <div class="container">
+        <h1>Search</h1>
+        <form class="search-box" role="search" data-search-form data-typeahead-form>
+          <label for="s-q" class="sr-only">Search Carers UK</label>
+          <div class="ta-wrap">
+            <input type="search" id="s-q" name="q" data-search-input data-typeahead autocomplete="off" placeholder="Try &quot;looking after my mum&quot; or &quot;respite&quot;">
+            <button type="submit" class="btn">Search</button>
+          </div>
+        </form>
+        <p class="small try-list">Try: <a href="?q=looking+after+my+mum">looking after my mum</a> · <a href="?q=respite">respite</a> · <a href="?q=demntia">demntia</a> · <a href="?q=GP+not+aware">GP not aware</a> · <a href="?q=zzqx">zzqx</a></p>
+      </div>
+    </div>
+
+    <div class="container" data-search-page>
+      <div class="s-bar">
+        <p class="s-count" aria-live="polite" data-count></p>
+        <div class="row">
+          <div class="field s-sort"><label for="s-sort">Sort</label>
+            <select id="s-sort" data-sort><option value="relevance">Most relevant</option><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="az">A to Z</option></select></div>
+          <div class="seg" role="group" aria-label="Filter layout"><button type="button" data-layout="sidebar">Filters at side</button><button type="button" data-layout="top">Filters on top</button></div>
+          <button type="button" class="btn btn-secondary btn-sm" data-modal-open="adv-modal">Advanced search</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-copy-link>Copy link</button>
+        </div>
+      </div>
+      <div class="stabs" data-tabs role="group" aria-label="Type of page"></div>
+      <div data-notices></div>
+      <div class="chips" data-chips></div>
+
+      <div class="s-layout">
+        <aside class="s-facets" data-facets aria-label="Filters"></aside>
+        <div>
+          <div class="panel bestbet" data-bestbet hidden></div>
+          <div data-results></div>
+        </div>
+      </div>
+
+      <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Everything is in the address: copy it and the same search, filters, tab, sort and layout open for anyone. Back and Forward step through searches.</p>
+      <p class="wf-note" data-note="2"><span class="wf-note-label">Behaviour</span>A page written for all four nations shows once, labelled with the nations it covers. Choosing a nation keeps "all nations" pages and removes the others.</p>
+      <p class="wf-note query" data-note="3"><span class="wf-note-label">Open question</span>Can we see the site's search logs? The words people type before they find help are the best source for the synonym list.</p>
+      <p class="wf-note" data-note="4"><span class="wf-note-label">Behaviour</span>Later phase, not built here: search analytics for editors, saved searches, Word and PowerPoint documents, and searching the forum alongside the site.</p>
+    </div>
+
+    <!-- Advanced search -->
+    <div class="wf-modal" id="adv-modal" role="dialog" aria-modal="true" aria-labelledby="adv-title">
+      <div class="wf-modal-panel" data-advanced>
+        <button type="button" class="wf-modal-close" aria-label="Close">×</button>
+        <h2 id="adv-title">Advanced search</h2>
+        <div class="form-grid">
+          <div class="field"><label for="adv-cat">Find</label><select id="adv-cat" data-adv-cat></select></div>
+          <div class="field"><label for="adv-words">Mentioning</label><input type="text" id="adv-words" data-adv-words></div>
+          <div class="field"><label for="adv-topic">About</label><select id="adv-topic" data-adv-topic></select></div>
+          <div class="field"><label for="adv-nation">For</label><select id="adv-nation" data-adv-nation></select></div>
+          <div class="field full"><label for="adv-not">But not mentioning</label><input type="text" id="adv-not" data-adv-not></div>
+        </div>
+        <p class="adv-read" data-adv-read></p>
+        <div class="row between"><b data-adv-count aria-live="polite"></b><button type="button" class="btn" data-adv-go>Show results</button></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/search.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

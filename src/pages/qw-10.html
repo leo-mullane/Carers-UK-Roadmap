@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QW10 Email your MP from the campaign page – Carers UK quick win</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body class="qw-page">
+  <!-- @@include header.html -->
+
+  <main id="main">
+    <aside class="proposal" aria-label="About this quick win">
+      <div class="container">
+        <p class="proposal-eyebrow">Quick win 10 of 17 · Email your MP from the campaign page</p>
+        <div class="proposal-grid">
+          <div><h2>What we're proposing</h2><p>A small "email your MP" tool for campaigns that need MPs' support, with a postcode lookup and a template people can make their own. It can be added to the current Health Bill page without the rest of prototype 4.</p></div>
+          <div><h2>Why</h2><p>The Health Bill campaign is heading for Report stage, but its page has no action for individual carers. The Carers Rights Day guidance on politicians sends people to writetothem.com to find their MP.</p></div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="container">
+      <!-- QW10, idea 20 -->
+      <div class="page-head qw-head"><span class="eyebrow">Quick win 10</span><h1>Email your MP from the campaign page</h1><p>Postcode, a few words of your own, send.</p></div>
+      <p class="qw-try"><strong>Try:</strong> Enter SE1, add a sentence of your own, and send.</p>
+      <div class="qw-compare" data-qw="mp"><section class="qw-pane"><p class="qw-label">Find your MP</p><div class="field"><label for="qmp-pc">Postcode</label><div class="row"><input type="text" id="qmp-pc" data-qmp-pc placeholder="SE1, M1, CF10, EH1…"><button type="button" class="btn btn-sm" data-qmp-find>Find</button></div></div><p class="small" data-qmp-seat aria-live="polite"></p><div class="field"><label for="qmp-own">In your own words</label><textarea id="qmp-own" rows="3" data-qmp-own></textarea></div><button type="button" class="btn" data-qmp-send disabled>Send</button><p class="small" data-qmp-done aria-live="polite"></p></section><section class="qw-pane qw-proposed"><p class="qw-label">Your email</p><div class="qw-letter" data-qmp-letter>Enter a postcode to start.</div></section></div>
+      <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Constituencies are sample data; MP names are placeholders.</p>
+      <p class="wf-note query" data-note="2"><span class="wf-note-label">Open question</span>Which sending service would Carers UK want to use?</p>
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/quickwins.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

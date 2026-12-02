@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carers UK prototypes – overview</title>
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/theme.css">
+</head>
+<body class="hub">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Prototype navigator (replaces Carers UK's own header, navigation and breadcrumbs, R01) -->
+  <header class="sticky site-header proto-nav">
+    <!-- Two tabs: the five big improvements and the quick wins (R08) -->
+    <div class="proto-tabs">
+      <div class="container">
+        <nav aria-label="Prototype sets">
+          <a href="./index.html" data-tab-link="big">Big improvements</a>
+          <a href="./quick-wins.html" data-tab-link="qw">Quick wins</a>
+        </nav>
+      </div>
+    </div>
+    <div class="container proto-nav-row">
+      <a class="proto-home" href="./index.html" aria-label="Carers UK prototypes, overview"><span class="proto-logo" aria-hidden="true"></span>carers<b>uk</b> <span>prototypes</span></a>
+      <nav aria-label="Prototypes" data-set="big">
+        <ul class="proto-links">
+          <li><a href="./index.html" data-proto="index">Overview</a></li>
+          <li><a href="./pages/am-i-a-carer.html" data-proto="am-i-a-carer"><span class="n">1</span> Am I a carer?</a></li>
+          <li><a href="./pages/home.html" data-proto="home"><span class="n">2</span> Start here</a></li>
+          <li class="sub"><a href="./pages/situation.html" data-proto="situation">Situation</a></li>
+          <li class="sub"><a href="./pages/search.html" data-proto="search search-config">Search</a></li>
+          <li><a href="./pages/spot-a-carer.html" data-proto="spot-a-carer"><span class="n">3</span> Spot a carer</a></li>
+          <li><a href="./pages/campaigns.html" data-proto="campaigns"><span class="n">4</span> Campaigns</a></li>
+          <li class="sub"><a href="./pages/campaign.html" data-proto="campaign">Campaign</a></li>
+          <li><a href="./pages/carers-rights-day.html" data-proto="carers-rights-day"><span class="n">5</span> Campaign days</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Quick wins" data-set="qw" hidden>
+        <ul class="proto-links">
+          <li><a href="./quick-wins.html" data-proto="quick-wins">Overview</a></li>
+          <li class="qw-jump-li"><label class="qw-jump"><span>Quick win</span><select data-qw-jump aria-label="Go to a quick win"></select></label></li>
+        </ul>
+        <ul class="qw-seq" hidden>
+          <li><a href="./pages/qw-01.html" data-proto="qw-01">QW1 Who is a carer?</a></li>
+          <li><a href="./pages/qw-02.html" data-proto="qw-02">QW2 You might be a carer</a></li>
+          <li><a href="./pages/qw-03.html" data-proto="qw-03">QW3 Recognition stories</a></li>
+          <li><a href="./pages/qw-04.html" data-proto="qw-04">QW4 Tell your GP</a></li>
+          <li><a href="./pages/qw-05.html" data-proto="qw-05">QW5 Share the message</a></li>
+          <li><a href="./pages/qw-06.html" data-proto="qw-06">QW6 One result per page</a></li>
+          <li><a href="./pages/qw-07.html" data-proto="qw-07">QW7 Everyday words</a></li>
+          <li><a href="./pages/qw-08.html" data-proto="qw-08">QW8 Campaign status</a></li>
+          <li><a href="./pages/qw-09.html" data-proto="qw-09">QW9 What you can do</a></li>
+          <li><a href="./pages/qw-10.html" data-proto="qw-10">QW10 Email your MP</a></li>
+          <li><a href="./pages/qw-11.html" data-proto="qw-11">QW11 Organisation sign-up</a></li>
+          <li><a href="./pages/qw-12.html" data-proto="qw-12">QW12 Short sign-up</a></li>
+          <li><a href="./pages/qw-13.html" data-proto="qw-13">QW13 Downloads explained</a></li>
+          <li><a href="./pages/qw-14.html" data-proto="qw-14">QW14 Better sharing</a></li>
+          <li><a href="./pages/qw-15.html" data-proto="qw-15">QW15 Shorter join</a></li>
+          <li><a href="./pages/qw-16.html" data-proto="qw-16">QW16 Two carer numbers</a></li>
+          <li><a href="./pages/qw-17.html" data-proto="qw-17">QW17 Tidy-ups</a></li>
+
+        </ul>
+      </nav>
+      <!-- Notes switch (R02) -->
+      <button type="button" class="notes-toggle" role="switch" aria-checked="false" data-notes-toggle>
+        <span class="notes-track" aria-hidden="true"><span class="notes-thumb"></span></span>
+        <span class="notes-label">Notes off</span>
+      </button>
+    </div>
+  </header>
+
+
+  <!-- Landing page for the prototype pack -->
+  <div class="hub-hero">
+    <div class="container">
+      <div class="hub-brand"><span class="hub-logo"><span class="proto-logo" aria-hidden="true"></span>carers<b>uk</b></span></div>
+      <h1>Five ideas for the Carers UK website</h1>
+      <p class="lead">Clickable prototypes of five improvements, built around two aims: helping people recognise sooner that they're a carer, and giving campaigns the tools to turn support into action. They work: the check gives a result, search searches, messages are written for you, and every campaign action can be completed.</p>
+    </div>
+  </div>
+
+  <main id="main">
+    <div class="container">
+      <section aria-labelledby="aim1">
+        <h2 class="hub-h2" id="aim1">Recognising you're a carer, sooner</h2>
+        <ol class="proto-list">
+          <li class="proto-card">
+            <a class="proto-thumb" href="./pages/am-i-a-carer.html" tabindex="-1" aria-hidden="true"><span class="wf-placeholder" data-photo="thumb-check">Am I a carer?</span></a>
+            <div class="proto-body">
+              <span class="proto-num">1</span>
+              <h3><a href="./pages/am-i-a-carer.html">Am I a carer?</a></h3>
+              <p>A two-minute check that asks about the help someone gives, not whether they're a carer, then shows the rights and support that apply to them, in their nation, with three next steps.</p>
+              <p class="proto-try"><strong>Try:</strong> help your dad with lifts and paperwork for 5 to 19 hours a week in Scotland, while working. Then switch to "for someone I know".</p>
+              <a class="btn" href="./pages/am-i-a-carer.html">Open prototype</a>
+            </div>
+          </li>
+          <li class="proto-card">
+            <a class="proto-thumb" href="./pages/home.html" tabindex="-1" aria-hidden="true"><span class="wf-placeholder" data-photo="thumb-home">Start where you are</span></a>
+            <div class="proto-body">
+              <span class="proto-num">2</span>
+              <h3><a href="./pages/home.html">Start where you are</a></h3>
+              <p>A homepage that begins with situations people recognise, a <a href="./pages/situation.html">situation page</a> for each, and <a href="./pages/search.html">search</a> that understands everyday words like "looking after my mum".</p>
+              <p class="proto-try"><strong>Try:</strong> type "mum" in the homepage search, then open "My mum or dad needs more help" and tick two things.</p>
+              <a class="btn" href="./pages/home.html">Open prototype</a>
+            </div>
+          </li>
+          <li class="proto-card">
+            <a class="proto-thumb" href="./pages/spot-a-carer.html" tabindex="-1" aria-hidden="true"><span class="wf-placeholder" data-photo="thumb-spot">Help someone recognise it</span></a>
+            <div class="proto-body">
+              <span class="proto-num">3</span>
+              <h3><a href="./pages/spot-a-carer.html">Help someone recognise they're a carer</a></h3>
+              <p>For friends and family, a message builder that writes a kind note with the check linked in it. For GPs, pharmacies, wards, employers and schools, what to ask and record, free conversation cards and a carer-aware pledge.</p>
+              <p class="proto-try"><strong>Try:</strong> write to a colleague who has changed their hours, then switch to "Through my work" and choose Pharmacy.</p>
+              <a class="btn" href="./pages/spot-a-carer.html">Open prototype</a>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="aim2">
+        <h2 class="hub-h2" id="aim2">Supporting campaigns</h2>
+        <ol class="proto-list" start="4">
+          <li class="proto-card">
+            <a class="proto-thumb" href="./pages/campaigns.html" tabindex="-1" aria-hidden="true"><span class="wf-placeholder" data-photo="thumb-camp">Campaign action centre</span></a>
+            <div class="proto-body">
+              <span class="proto-num">4</span>
+              <h3><a href="./pages/campaigns.html">Campaign action centre</a></h3>
+              <p>Every campaign with its status and the actions it needs, and a <a href="./pages/campaign.html">campaign page</a> with a tracker, the asks and their progress, and actions built in: email your MP, add your organisation, share your experience.</p>
+              <p class="proto-try"><strong>Try:</strong> filter to "Email your MP", open the Health Bill campaign and email your MP from postcode SE1.</p>
+              <a class="btn" href="./pages/campaigns.html">Open prototype</a>
+            </div>
+          </li>
+          <li class="proto-card">
+            <a class="proto-thumb" href="./pages/carers-rights-day.html" tabindex="-1" aria-hidden="true"><span class="wf-placeholder" data-photo="thumb-crd">Campaign moments</span></a>
+            <div class="proto-body">
+              <span class="proto-num">5</span>
+              <h3><a href="./pages/carers-rights-day.html">Campaign moments</a></h3>
+              <p>A Carers Rights Day and Carers Week template that changes before, on and after the day, with a resources library you can filter and preview, and a register that maps every activity.</p>
+              <p class="proto-try"><strong>Try:</strong> switch between Before, On the day and After, filter the resources to Welsh, then register an activity in Cardiff.</p>
+              <a class="btn" href="./pages/carers-rights-day.html">Open prototype</a>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="hub-notes" aria-labelledby="review-title">
+        <div>
+          <h2 class="hub-h2" id="review-title">How to review</h2>
+          <ul>
+            <li>These are designed to sit with the current Carers UK site: Source Sans, the Carers UK red, rounded buttons and Carers UK's own photography, loaded from carersuk.org.</li>
+            <li>Everything interactive works: the check, search, filters, the message builder, forms, the MP email and the activity register. Links to pages outside these five go nowhere by design.</li>
+            <li>There are two tabs at the top. <strong>Big improvements</strong> holds these five prototypes. <a href="./quick-wins.html">Quick wins</a> holds smaller changes that can each be made on their own.</li>
+            <li>Switch <strong>Notes on</strong> (top right) to see what each prototype proposes and why, with notes on behaviour (yellow) and open questions for Carers UK (red). Notes start switched off.</li>
+            <li>Page titles, campaign names, report findings and carers' first names are from carersuk.org. Counts, constituencies, organisations, activities and anything in [square brackets] are sample content. MP names are placeholders. Rights shown in the check need checking by the advice team.</li>
+            <li>Works on a phone: open this page on your mobile to check the layouts.</li>
+          </ul>
+        </div>
+        <div class="panel surface">
+          <h2 class="hub-h2">Also in this pack</h2>
+          <ul class="hub-links">
+            <li><a href="./pages/situation.html">Situation page</a><span>Part of prototype 2</span></li>
+            <li><a href="./pages/search.html">Search</a><span>Part of prototype 2</span></li>
+            <li><a href="./pages/search-config.html">How search is configured</a><span>Part of prototype 2</span></li>
+            <li><a href="./pages/campaign.html">Campaign page</a><span>Part of prototype 4</span></li>
+            <li><a href="./quick-wins.html">Quick wins</a><span>The second tab: smaller changes, one page each</span></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Prototype pager (replaces Carers UK's own footer, R03) -->
+  <footer class="proto-footer">
+    <div class="container">
+      <nav class="proto-pager" aria-label="Previous and next prototype" data-proto-pager></nav>
+      <p class="wf-meta">Photography © Carers UK</p>
+    </div>
+  </footer>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/wireframe.js"></script>
+  <script src="./js/photos.js"></script>
+</body>
+</html>

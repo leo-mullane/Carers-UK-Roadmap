@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QW12 Campaign updates in three fields – Carers UK quick win</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body class="qw-page">
+  <!-- @@include header.html -->
+
+  <main id="main">
+    <aside class="proposal" aria-label="About this quick win">
+      <div class="container">
+        <p class="proposal-eyebrow">Quick win 12 of 17 · Campaign updates in three fields</p>
+        <div class="proposal-grid">
+          <div><h2>What we're proposing</h2><p>A three-field sign-up built into the campaigns pages, matching the site, with the postcode optional and explained.</p></div>
+          <div><h2>Why</h2><p>"Join our mailing list" on the campaigns page loads an embedded Cognito form in an iframe, which has its own look and loads separately from the page.</p></div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="container">
+      <!-- QW12, idea 23 -->
+      <div class="page-head qw-head"><span class="eyebrow">Quick win 12</span><h1>Campaign updates in three fields</h1><p>Name, email and an optional postcode, in the page rather than an embedded form.</p></div>
+      <p class="qw-try"><strong>Try:</strong> Sign up, leaving the postcode empty.</p>
+      <div class="qw-compare"><section class="qw-pane qw-today" aria-label="Today"><p class="qw-label">Today</p><div class="wf-placeholder embed">Embedded third-party form (iframe)</div></section><section class="qw-pane qw-proposed" aria-label="Proposed"><p class="qw-label">Proposed</p><form data-confirm="qsu-done" id="qsu-form"><div class="form-grid"><div class="field"><label for="qsu-name">First name <span class="req">*</span></label><input type="text" id="qsu-name" required data-error="Please tell us your first name."></div><div class="field"><label for="qsu-email">Email <span class="req">*</span></label><input type="email" id="qsu-email" required data-error="Please enter an email address."></div><div class="field full"><label for="qsu-pc">Postcode</label><input type="text" id="qsu-pc"><span class="field-hint">Optional. So we can tell you when your MP is involved.</span></div></div><button type="submit" class="btn btn-sm">Sign up</button></form><div class="confirm" id="qsu-done" hidden><p>Thanks, <b data-echo="qsu-name">there</b>. Check your inbox to confirm.</p></div></section></div>
+      <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Sends to the same mailing list as today; the form is ours rather than embedded.</p>
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/quickwins.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

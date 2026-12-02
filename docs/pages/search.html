@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search – Carers UK prototype 2</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/theme.css">
+</head>
+<body class="page-search">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Prototype navigator (replaces Carers UK's own header, navigation and breadcrumbs, R01) -->
+  <header class="sticky site-header proto-nav">
+    <!-- Two tabs: the five big improvements and the quick wins (R08) -->
+    <div class="proto-tabs">
+      <div class="container">
+        <nav aria-label="Prototype sets">
+          <a href="../index.html" data-tab-link="big">Big improvements</a>
+          <a href="../quick-wins.html" data-tab-link="qw">Quick wins</a>
+        </nav>
+      </div>
+    </div>
+    <div class="container proto-nav-row">
+      <a class="proto-home" href="../index.html" aria-label="Carers UK prototypes, overview"><span class="proto-logo" aria-hidden="true"></span>carers<b>uk</b> <span>prototypes</span></a>
+      <nav aria-label="Prototypes" data-set="big">
+        <ul class="proto-links">
+          <li><a href="../index.html" data-proto="index">Overview</a></li>
+          <li><a href="../pages/am-i-a-carer.html" data-proto="am-i-a-carer"><span class="n">1</span> Am I a carer?</a></li>
+          <li><a href="../pages/home.html" data-proto="home"><span class="n">2</span> Start here</a></li>
+          <li class="sub"><a href="../pages/situation.html" data-proto="situation">Situation</a></li>
+          <li class="sub"><a href="../pages/search.html" data-proto="search search-config">Search</a></li>
+          <li><a href="../pages/spot-a-carer.html" data-proto="spot-a-carer"><span class="n">3</span> Spot a carer</a></li>
+          <li><a href="../pages/campaigns.html" data-proto="campaigns"><span class="n">4</span> Campaigns</a></li>
+          <li class="sub"><a href="../pages/campaign.html" data-proto="campaign">Campaign</a></li>
+          <li><a href="../pages/carers-rights-day.html" data-proto="carers-rights-day"><span class="n">5</span> Campaign days</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Quick wins" data-set="qw" hidden>
+        <ul class="proto-links">
+          <li><a href="../quick-wins.html" data-proto="quick-wins">Overview</a></li>
+          <li class="qw-jump-li"><label class="qw-jump"><span>Quick win</span><select data-qw-jump aria-label="Go to a quick win"></select></label></li>
+        </ul>
+        <ul class="qw-seq" hidden>
+          <li><a href="../pages/qw-01.html" data-proto="qw-01">QW1 Who is a carer?</a></li>
+          <li><a href="../pages/qw-02.html" data-proto="qw-02">QW2 You might be a carer</a></li>
+          <li><a href="../pages/qw-03.html" data-proto="qw-03">QW3 Recognition stories</a></li>
+          <li><a href="../pages/qw-04.html" data-proto="qw-04">QW4 Tell your GP</a></li>
+          <li><a href="../pages/qw-05.html" data-proto="qw-05">QW5 Share the message</a></li>
+          <li><a href="../pages/qw-06.html" data-proto="qw-06">QW6 One result per page</a></li>
+          <li><a href="../pages/qw-07.html" data-proto="qw-07">QW7 Everyday words</a></li>
+          <li><a href="../pages/qw-08.html" data-proto="qw-08">QW8 Campaign status</a></li>
+          <li><a href="../pages/qw-09.html" data-proto="qw-09">QW9 What you can do</a></li>
+          <li><a href="../pages/qw-10.html" data-proto="qw-10">QW10 Email your MP</a></li>
+          <li><a href="../pages/qw-11.html" data-proto="qw-11">QW11 Organisation sign-up</a></li>
+          <li><a href="../pages/qw-12.html" data-proto="qw-12">QW12 Short sign-up</a></li>
+          <li><a href="../pages/qw-13.html" data-proto="qw-13">QW13 Downloads explained</a></li>
+          <li><a href="../pages/qw-14.html" data-proto="qw-14">QW14 Better sharing</a></li>
+          <li><a href="../pages/qw-15.html" data-proto="qw-15">QW15 Shorter join</a></li>
+          <li><a href="../pages/qw-16.html" data-proto="qw-16">QW16 Two carer numbers</a></li>
+          <li><a href="../pages/qw-17.html" data-proto="qw-17">QW17 Tidy-ups</a></li>
+
+        </ul>
+      </nav>
+      <!-- Notes switch (R02) -->
+      <button type="button" class="notes-toggle" role="switch" aria-checked="false" data-notes-toggle>
+        <span class="notes-track" aria-hidden="true"><span class="notes-thumb"></span></span>
+        <span class="notes-label">Notes off</span>
+      </button>
+    </div>
+  </header>
+
+
+  <main id="main">
+    <aside class="proposal" aria-label="About this page">
+      <div class="container">
+        <p class="proposal-eyebrow">Prototype 2 · Search that understands everyday words</p>
+        <div class="proposal-grid">
+          <div>
+            <h2>What we're proposing</h2>
+            <p>Site search that understands the words people use before they use the word "carer". "Looking after my mum" finds caring help for parents and recommends the check. It shows each page once rather than once per nation, puts help pages above news and PDFs, corrects spelling, and lets people filter by topic, who they care for and nation, with counts that update as they go.</p>
+            <p>It's the same engine behind the typeahead on the homepage. Ranking, synonyms and recommended results are all settings; <a href="search-config.html">see how search is configured</a>.</p>
+          </div>
+          <div>
+            <h2>Why</h2>
+            <p>On the live site, "am I a carer" and "looking after my mum" both report 3,787 results. The first page for "looking after my mum" lists "Looking after yourself", "Looking after your body" and "Looking after someone guide" four times each, once for each nation, before anything about parents. The result count runs into the query ("Found 3787 results foram i a carer").</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="page-head">
+      <div class="container">
+        <h1>Search</h1>
+        <form class="search-box" role="search" data-search-form data-typeahead-form>
+          <label for="s-q" class="sr-only">Search Carers UK</label>
+          <div class="ta-wrap">
+            <input type="search" id="s-q" name="q" data-search-input data-typeahead autocomplete="off" placeholder="Try &quot;looking after my mum&quot; or &quot;respite&quot;">
+            <button type="submit" class="btn">Search</button>
+          </div>
+        </form>
+        <p class="small try-list">Try: <a href="?q=looking+after+my+mum">looking after my mum</a> · <a href="?q=respite">respite</a> · <a href="?q=demntia">demntia</a> · <a href="?q=GP+not+aware">GP not aware</a> · <a href="?q=zzqx">zzqx</a></p>
+      </div>
+    </div>
+
+    <div class="container" data-search-page>
+      <div class="s-bar">
+        <p class="s-count" aria-live="polite" data-count></p>
+        <div class="row">
+          <div class="field s-sort"><label for="s-sort">Sort</label>
+            <select id="s-sort" data-sort><option value="relevance">Most relevant</option><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="az">A to Z</option></select></div>
+          <div class="seg" role="group" aria-label="Filter layout"><button type="button" data-layout="sidebar">Filters at side</button><button type="button" data-layout="top">Filters on top</button></div>
+          <button type="button" class="btn btn-secondary btn-sm" data-modal-open="adv-modal">Advanced search</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-copy-link>Copy link</button>
+        </div>
+      </div>
+      <div class="stabs" data-tabs role="group" aria-label="Type of page"></div>
+      <div data-notices></div>
+      <div class="chips" data-chips></div>
+
+      <div class="s-layout">
+        <aside class="s-facets" data-facets aria-label="Filters"></aside>
+        <div>
+          <div class="panel bestbet" data-bestbet hidden></div>
+          <div data-results></div>
+        </div>
+      </div>
+
+      <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Everything is in the address: copy it and the same search, filters, tab, sort and layout open for anyone. Back and Forward step through searches.</p>
+      <p class="wf-note" data-note="2"><span class="wf-note-label">Behaviour</span>A page written for all four nations shows once, labelled with the nations it covers. Choosing a nation keeps "all nations" pages and removes the others.</p>
+      <p class="wf-note query" data-note="3"><span class="wf-note-label">Open question</span>Can we see the site's search logs? The words people type before they find help are the best source for the synonym list.</p>
+      <p class="wf-note" data-note="4"><span class="wf-note-label">Behaviour</span>Later phase, not built here: search analytics for editors, saved searches, Word and PowerPoint documents, and searching the forum alongside the site.</p>
+    </div>
+
+    <!-- Advanced search -->
+    <div class="wf-modal" id="adv-modal" role="dialog" aria-modal="true" aria-labelledby="adv-title">
+      <div class="wf-modal-panel" data-advanced>
+        <button type="button" class="wf-modal-close" aria-label="Close">×</button>
+        <h2 id="adv-title">Advanced search</h2>
+        <div class="form-grid">
+          <div class="field"><label for="adv-cat">Find</label><select id="adv-cat" data-adv-cat></select></div>
+          <div class="field"><label for="adv-words">Mentioning</label><input type="text" id="adv-words" data-adv-words></div>
+          <div class="field"><label for="adv-topic">About</label><select id="adv-topic" data-adv-topic></select></div>
+          <div class="field"><label for="adv-nation">For</label><select id="adv-nation" data-adv-nation></select></div>
+          <div class="field full"><label for="adv-not">But not mentioning</label><input type="text" id="adv-not" data-adv-not></div>
+        </div>
+        <p class="adv-read" data-adv-read></p>
+        <div class="row between"><b data-adv-count aria-live="polite"></b><button type="button" class="btn" data-adv-go>Show results</button></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Prototype pager (replaces Carers UK's own footer, R03) -->
+  <footer class="proto-footer">
+    <div class="container">
+      <nav class="proto-pager" aria-label="Previous and next prototype" data-proto-pager></nav>
+      <p class="wf-meta">Photography © Carers UK</p>
+    </div>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/wireframe.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/photos.js"></script>
+</body>
+</html>

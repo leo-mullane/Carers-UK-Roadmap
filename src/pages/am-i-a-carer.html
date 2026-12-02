@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Am I a carer? – Carers UK prototype 1</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body class="page-checker">
+  <!-- @@include header.html -->
+
+  <main id="main">
+    <!-- Proposal panel, shown with Notes on (R02) -->
+    <aside class="proposal" aria-label="About this prototype">
+      <div class="container">
+        <p class="proposal-eyebrow">Prototype 1 · Am I a carer?</p>
+        <div class="proposal-grid">
+          <div>
+            <h2>What we're proposing</h2>
+            <p>A short check, linked from every page, that asks about the help someone gives rather than whether they're a carer. Five questions in everyday words: who you help, why, what you do, roughly how long it takes, and where you live. The answer is a plain "it sounds like you're a carer", followed by the rights and support that apply to that person, in their nation, with three next steps.</p>
+            <p>It also works for someone checking on behalf of a friend or relative, which feeds prototype 3.</p>
+          </div>
+          <div>
+            <h2>Why</h2>
+            <p>Carers Rights Day 2026 was about helping people recognise sooner that they're a carer, and the report published for it says it can take several years for someone to identify as one. On the site today, the only definition of a carer we found is on About us › Why we're here. The homepage asks "Caring for a family member or someone else close to you?" and then sends people to "Find out more" on that same about page.</p>
+            <p>Searching the site for "am I a carer" returns 3,787 results, led by a volunteer story and Welsh-language news. There's no page that answers the question.</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Checker (R10) -->
+    <div class="page-head checker-head">
+      <div class="container">
+        <span class="eyebrow">Am I a carer?</span>
+        <h1 data-who-title>Do you look after someone?</h1>
+        <p>Lots of people help a family member, friend or neighbour without ever thinking of themselves as a carer. Answer five quick questions about the help you give and we'll tell you what it means for you. It takes about two minutes, and we don't ask for your name.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="checker" data-checker>
+        <!-- Who is this for (R11) -->
+        <div class="row checker-for">
+          <span class="small">I'm checking</span>
+          <div class="seg" role="group" aria-label="Who you're checking for">
+            <button type="button" aria-pressed="true" data-for="me">for myself</button>
+            <button type="button" aria-pressed="false" data-for="them">for someone I know</button>
+          </div>
+        </div>
+        <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>"For someone I know" changes every question to "they" and ends with a gentle message the person can send them (prototype 3).</p>
+
+        <ol class="stepper five" aria-label="Progress">
+          <li data-step-label="1">Who</li>
+          <li data-step-label="2">Why</li>
+          <li data-step-label="3">What you do</li>
+          <li data-step-label="4">Time</li>
+          <li data-step-label="5">About you</li>
+        </ol>
+
+        <form class="checker-form" data-checker-form novalidate>
+          <section class="checker-step" data-step="1" aria-labelledby="q1">
+            <h2 id="q1" data-q="Who do you help?|Who do they help?">Who do you help?</h2>
+            <p class="muted">Choose the one that fits best.</p>
+            <div class="choice-grid" data-options="who" data-single></div>
+          </section>
+
+          <section class="checker-step" data-step="2" aria-labelledby="q2" hidden>
+            <h2 id="q2">Why do they need help?</h2>
+            <p class="muted">Choose any that apply. It's fine not to be sure.</p>
+            <div class="choice-grid" data-options="why"></div>
+          </section>
+
+          <section class="checker-step" data-step="3" aria-labelledby="q3" hidden>
+            <h2 id="q3" data-q="What do you do for them?|What do they do for the person they help?">What do you do for them?</h2>
+            <p class="muted">Tick everything you do, however small it seems. This is the question most people underestimate.</p>
+            <div class="choice-grid tasks" data-options="tasks"></div>
+            <p class="small"><span data-task-count>0</span> ticked</p>
+            <!-- Annotation (R12) -->
+            <p class="wf-note" data-note="2"><span class="wf-note-label">Behaviour</span>The tasks are written the way people describe them, not in service language. Any one of them, done because someone needs help, is caring. The result explains that.</p>
+          </section>
+
+          <section class="checker-step" data-step="4" aria-labelledby="q4" hidden>
+            <h2 id="q4" data-q="Roughly how much time does it take in a week?|Roughly how much time does it take them in a week?">Roughly how much time does it take in a week?</h2>
+            <p class="muted">Include time spent on the phone, travelling and waiting at appointments.</p>
+            <div class="choice-grid" data-options="hours" data-single></div>
+          </section>
+
+          <section class="checker-step" data-step="5" aria-labelledby="q5" hidden>
+            <h2 id="q5" data-q="A bit about you|A bit about them">A bit about you</h2>
+            <fieldset>
+              <legend data-q="Do you also…|Do they also…">Do you also…</legend>
+              <div class="choice-grid" data-options="life" data-single></div>
+            </fieldset>
+            <fieldset>
+              <legend data-q="Where do you live?|Where do they live?">Where do you live?</legend>
+              <p class="small muted">Rights and benefits are different in each nation.</p>
+              <div class="seg nation-seg" role="group" aria-label="Nation" data-nation></div>
+            </fieldset>
+            <p class="wf-note query" data-note="3"><span class="wf-note-label">Open question</span>Should we ask for a postcode instead, so the result can name the local carers' organisation and council? It's more useful but feels more personal.</p>
+          </section>
+
+          <div class="step-nav">
+            <button type="button" class="btn btn-secondary" data-step-back hidden>Back</button>
+            <button type="button" class="btn" data-step-next>Next</button>
+          </div>
+          <p class="field-error" data-step-error hidden>Please choose an answer to carry on.</p>
+        </form>
+
+        <!-- Result (R13–R15) -->
+        <section class="checker-result" data-result hidden tabindex="-1" aria-labelledby="result-title">
+          <div class="result-verdict">
+            <span class="eyebrow">Your result</span>
+            <h2 id="result-title" data-verdict>It sounds like you're a carer</h2>
+            <p class="lead" data-verdict-text></p>
+            <p class="small muted" data-summary></p>
+          </div>
+
+          <div class="split">
+            <div>
+              <h3>What this means for you</h3>
+              <div class="rights" data-rights></div>
+              <p class="wf-note" data-note="4"><span class="wf-note-label">Behaviour</span>Only the rights that apply appear, worded for the nation chosen: Carer Support Payment in Scotland, Carer's Allowance elsewhere; Carer's Leave in England, Scotland and Wales. Each card links to the existing help page.</p>
+              <p class="wf-note query" data-note="5"><span class="wf-note-label">Open question</span>Who signs off the rules behind each result? We'd suggest the advice team owns them in the CMS, so a change in the law is an edit, not a development job.</p>
+            </div>
+            <aside class="stack">
+              <div class="panel next-steps">
+                <h3>Your next three steps</h3>
+                <ol class="how-list" data-steps></ol>
+              </div>
+              <div class="panel surface">
+                <h3 class="h4">Keep these results</h3>
+                <form data-confirm="email-done" id="email-form" class="stack">
+                  <div class="field"><label for="res-email">Email address <span class="req">*</span></label><input type="email" id="res-email" required data-error="Please enter an email address, like name@example.com."></div>
+                  <label class="check"><input type="checkbox"> Also send me Carers UK's free carers' newsletter</label>
+                  <div class="row"><button type="submit" class="btn">Email my results</button><button type="button" class="btn btn-secondary" data-print>Print</button></div>
+                </form>
+                <div class="confirm" id="email-done" hidden><h4>Sent</h4><p>We've emailed your results to <b data-echo="res-email">you</b>. Reference <span class="ref" data-ref="AIC">AIC-0000</span>.</p></div>
+              </div>
+              <div class="panel">
+                <h3 class="h4">Talk it through</h3>
+                <p class="small">Our helpline advisers can help you work out what support you could get.</p>
+                <p class="contact-line"><b>[Helpline number]</b><a href="#">Email an adviser</a></p>
+              </div>
+            </aside>
+          </div>
+
+          <div class="panel share-them" data-share-them hidden>
+            <h3>Let them know, gently</h3>
+            <p>It sounds like the person you're thinking of is a carer. They may not see it that way yet. <a href="spot-a-carer.html?from=check">Write them a short message</a> with this check linked in it.</p>
+          </div>
+
+          <div class="row result-foot">
+            <button type="button" class="btn btn-secondary" data-restart>Start again</button>
+            <a href="situation.html">Read more about your situation</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

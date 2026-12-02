@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help someone recognise they're a carer – Carers UK prototype 3</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/theme.css">
+</head>
+<body class="page-spot">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Prototype navigator (replaces Carers UK's own header, navigation and breadcrumbs, R01) -->
+  <header class="sticky site-header proto-nav">
+    <!-- Two tabs: the five big improvements and the quick wins (R08) -->
+    <div class="proto-tabs">
+      <div class="container">
+        <nav aria-label="Prototype sets">
+          <a href="../index.html" data-tab-link="big">Big improvements</a>
+          <a href="../quick-wins.html" data-tab-link="qw">Quick wins</a>
+        </nav>
+      </div>
+    </div>
+    <div class="container proto-nav-row">
+      <a class="proto-home" href="../index.html" aria-label="Carers UK prototypes, overview"><span class="proto-logo" aria-hidden="true"></span>carers<b>uk</b> <span>prototypes</span></a>
+      <nav aria-label="Prototypes" data-set="big">
+        <ul class="proto-links">
+          <li><a href="../index.html" data-proto="index">Overview</a></li>
+          <li><a href="../pages/am-i-a-carer.html" data-proto="am-i-a-carer"><span class="n">1</span> Am I a carer?</a></li>
+          <li><a href="../pages/home.html" data-proto="home"><span class="n">2</span> Start here</a></li>
+          <li class="sub"><a href="../pages/situation.html" data-proto="situation">Situation</a></li>
+          <li class="sub"><a href="../pages/search.html" data-proto="search search-config">Search</a></li>
+          <li><a href="../pages/spot-a-carer.html" data-proto="spot-a-carer"><span class="n">3</span> Spot a carer</a></li>
+          <li><a href="../pages/campaigns.html" data-proto="campaigns"><span class="n">4</span> Campaigns</a></li>
+          <li class="sub"><a href="../pages/campaign.html" data-proto="campaign">Campaign</a></li>
+          <li><a href="../pages/carers-rights-day.html" data-proto="carers-rights-day"><span class="n">5</span> Campaign days</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Quick wins" data-set="qw" hidden>
+        <ul class="proto-links">
+          <li><a href="../quick-wins.html" data-proto="quick-wins">Overview</a></li>
+          <li class="qw-jump-li"><label class="qw-jump"><span>Quick win</span><select data-qw-jump aria-label="Go to a quick win"></select></label></li>
+        </ul>
+        <ul class="qw-seq" hidden>
+          <li><a href="../pages/qw-01.html" data-proto="qw-01">QW1 Who is a carer?</a></li>
+          <li><a href="../pages/qw-02.html" data-proto="qw-02">QW2 You might be a carer</a></li>
+          <li><a href="../pages/qw-03.html" data-proto="qw-03">QW3 Recognition stories</a></li>
+          <li><a href="../pages/qw-04.html" data-proto="qw-04">QW4 Tell your GP</a></li>
+          <li><a href="../pages/qw-05.html" data-proto="qw-05">QW5 Share the message</a></li>
+          <li><a href="../pages/qw-06.html" data-proto="qw-06">QW6 One result per page</a></li>
+          <li><a href="../pages/qw-07.html" data-proto="qw-07">QW7 Everyday words</a></li>
+          <li><a href="../pages/qw-08.html" data-proto="qw-08">QW8 Campaign status</a></li>
+          <li><a href="../pages/qw-09.html" data-proto="qw-09">QW9 What you can do</a></li>
+          <li><a href="../pages/qw-10.html" data-proto="qw-10">QW10 Email your MP</a></li>
+          <li><a href="../pages/qw-11.html" data-proto="qw-11">QW11 Organisation sign-up</a></li>
+          <li><a href="../pages/qw-12.html" data-proto="qw-12">QW12 Short sign-up</a></li>
+          <li><a href="../pages/qw-13.html" data-proto="qw-13">QW13 Downloads explained</a></li>
+          <li><a href="../pages/qw-14.html" data-proto="qw-14">QW14 Better sharing</a></li>
+          <li><a href="../pages/qw-15.html" data-proto="qw-15">QW15 Shorter join</a></li>
+          <li><a href="../pages/qw-16.html" data-proto="qw-16">QW16 Two carer numbers</a></li>
+          <li><a href="../pages/qw-17.html" data-proto="qw-17">QW17 Tidy-ups</a></li>
+
+        </ul>
+      </nav>
+      <!-- Notes switch (R02) -->
+      <button type="button" class="notes-toggle" role="switch" aria-checked="false" data-notes-toggle>
+        <span class="notes-track" aria-hidden="true"><span class="notes-thumb"></span></span>
+        <span class="notes-label">Notes off</span>
+      </button>
+    </div>
+  </header>
+
+
+  <main id="main">
+    <aside class="proposal" aria-label="About this prototype">
+      <div class="container">
+        <p class="proposal-eyebrow">Prototype 3 · Help someone recognise it</p>
+        <div class="proposal-grid">
+          <div>
+            <h2>What we're proposing</h2>
+            <p>A permanent home for the Carers Rights Day message, "Someone you know is a carer – but do they know it yet?", with two routes. For friends and family: a message builder that writes a kind, short note, with the check linked in it, ready to send by WhatsApp, text or email. For people in GP practices, pharmacies, wards, workplaces, schools and community groups: what to ask, what to record and where to refer, a free conversation card to order, and a pledge to become a carer-aware organisation.</p>
+          </div>
+          <div>
+            <h2>Why</h2>
+            <p>The report published for Carers Rights Day found that 32% of carers say their GP is not aware they're a carer, 38% say the same of the hospital consultant or nurse, and 47% say it of their local authority. It calls for services and employers to proactively help people self-identify. Today that call lives inside a report and a campaign page that will date. Anne's story shows what works: a gentle letter from her GP surgery, from people she trusted.</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="page-head spot-head">
+      <div class="container sit-head-grid">
+        <div>
+          <span class="eyebrow">Spot a carer</span>
+          <h1>Someone you know is a carer. Do they know it yet?</h1>
+          <p class="lead">Many people care for years before they realise. Hearing it from someone they trust is often what makes the difference. Here's how to help.</p>
+        </div>
+        <div class="wf-placeholder ratio-4-3" data-photo="spot">Photograph: two people talking over coffee</div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="tabs spot-tabs">
+        <button type="button" class="tab active" data-tab="t-someone">Someone I know</button>
+        <button type="button" class="tab" data-tab="t-work">Through my work</button>
+      </div>
+
+      <div class="tab-panels">
+        <!-- Friends and family: message builder (R30–R32) -->
+        <section class="tab-panel active" id="t-someone" aria-label="Someone I know">
+          <div class="split">
+            <div>
+              <h2>Write them a short message</h2>
+              <p class="muted">Answer three questions and we'll write something kind and low-key. You can change every word.</p>
+              <fieldset>
+                <legend>Who are they to you?</legend>
+                <div class="chip-set" data-msg-rel>
+                  <button type="button" class="chip" aria-pressed="true" data-v="friend">A friend</button>
+                  <button type="button" class="chip" aria-pressed="false" data-v="sibling">My brother or sister</button>
+                  <button type="button" class="chip" aria-pressed="false" data-v="colleague">A colleague</button>
+                  <button type="button" class="chip" aria-pressed="false" data-v="neighbour">A neighbour</button>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>What have you noticed? <span class="muted small">(choose any)</span></legend>
+                <div class="chip-set" data-msg-noticed></div>
+              </fieldset>
+              <div class="field"><label for="msg-name">Their first name <span class="muted small">(optional)</span></label><input type="text" id="msg-name" data-msg-name autocomplete="off"></div>
+              <div class="field"><label for="msg-text">Your message</label><textarea id="msg-text" rows="10" data-msg-text></textarea></div>
+              <div class="row share-row">
+                <a class="btn" href="#" data-send="wa">Send by WhatsApp</a>
+                <a class="btn btn-secondary" href="#" data-send="sms">Text</a>
+                <a class="btn btn-secondary" href="#" data-send="email">Email</a>
+                <button type="button" class="btn btn-secondary" data-send="copy">Copy</button>
+              </div>
+              <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>The message rewrites itself as choices change, until the person edits it; after that their words are kept. Nothing is stored or sent by Carers UK. Each button opens the person's own app with the message ready.</p>
+              <p class="wf-note query" data-note="2"><span class="wf-note-label">Open question</span>Should the link in the message carry a tag (for example ?from=friend), so Carers UK can see how many people arrive at the check this way?</p>
+            </div>
+            <aside class="stack">
+              <div class="panel surface">
+                <h3 class="h4">Starting the conversation</h3>
+                <ul class="dos">
+                  <li><b>Do</b> say what you've noticed, kindly: "You do a lot for your dad."</li>
+                  <li><b>Do</b> mention what they might be missing: support, rights at work, a break.</li>
+                  <li><b>Don't</b> push the word "carer" if it doesn't land. The check does that gently.</li>
+                  <li><b>Don't</b> expect an answer straight away.</li>
+                </ul>
+              </div>
+              <figure class="panel sit-story">
+                <div class="wf-placeholder ratio-4-3" data-photo="anne">Anne</div>
+                <blockquote>"It took the GP surgery to convince me and I'm very grateful they did."</blockquote>
+                <figcaption><b>Anne</b> <a class="small" href="#">Read Anne's story</a></figcaption>
+              </figure>
+            </aside>
+          </div>
+        </section>
+
+        <!-- Professionals (R33–R36) -->
+        <section class="tab-panel" id="t-work" aria-label="Through my work">
+          <h2>Help people recognise they're caring, where you work</h2>
+          <fieldset>
+            <legend>Where do you work?</legend>
+            <div class="chip-set" data-settings></div>
+          </fieldset>
+          <div class="setting-detail" data-setting-detail aria-live="polite"></div>
+          <p class="wf-note" data-note="3"><span class="wf-note-label">Behaviour</span>Each setting has its own three questions to ask, what to record and where to refer. Written once in the CMS, reused in the printed card and the pledge pack.</p>
+
+          <div class="split spot-work">
+            <!-- Order cards -->
+            <section class="panel" aria-labelledby="order-title">
+              <h3 id="order-title">Order free conversation cards</h3>
+              <p class="small">A pocket card with the three questions on one side and a QR code to the check on the other.</p>
+              <div class="wf-placeholder ratio-16-9 card-preview">Card preview: "Are you looking after someone?" with QR code</div>
+              <form data-confirm="order-done" id="order-form">
+                <div class="form-grid">
+                  <div class="field"><label for="o-org">Organisation <span class="req">*</span></label><input type="text" id="o-org" required data-error="Please tell us your organisation."></div>
+                  <div class="field"><label for="o-qty">How many</label><select id="o-qty"><option>25</option><option>50</option><option>100</option><option>250</option></select></div>
+                  <div class="field"><label for="o-email">Email <span class="req">*</span></label><input type="email" id="o-email" required data-error="Please enter an email address."></div>
+                  <div class="field"><label for="o-pc">Postcode <span class="req">*</span></label><input type="text" id="o-pc" required data-error="Please enter a postcode."></div>
+                </div>
+                <div class="row"><button type="submit" class="btn">Order cards</button><a href="#" class="small">Or print them yourself (PDF)</a></div>
+              </form>
+              <div class="confirm" id="order-done" hidden><h4>Ordered</h4><p>Your cards are on their way. Reference <span class="ref" data-ref="CARD">CARD-0000</span>.</p></div>
+              <p class="wf-note query" data-note="4"><span class="wf-note-label">Open question</span>Is there budget to print and post cards, or should this start as print-at-home only?</p>
+            </section>
+
+            <!-- Pledge -->
+            <section class="panel pledge" aria-labelledby="pledge-title">
+              <h3 id="pledge-title">Become a carer-aware organisation</h3>
+              <p class="big-count"><span data-pledge-count>1,284</span> <span class="small">organisations have pledged</span></p>
+              <p class="small">Pledge to ask, record and refer. You'll get the pack, a badge for your website and a reminder before Carers Week and Carers Rights Day.</p>
+              <form data-confirm="pledge-done" id="pledge-form">
+                <div class="field"><label for="p-org">Organisation <span class="req">*</span></label><input type="text" id="p-org" required data-error="Please tell us your organisation."></div>
+                <div class="field"><label for="p-type">Type</label><select id="p-type" data-setting-select></select></div>
+                <label class="check"><input type="checkbox" required data-error="Please confirm the pledge."> We'll ask, record and refer</label>
+                <button type="submit" class="btn">Make the pledge</button>
+              </form>
+              <div class="confirm" id="pledge-done" hidden><h4>Thank you</h4><p><b data-echo="p-org">Your organisation</b> is now carer-aware. Your pack is on its way.</p></div>
+              <p class="small muted">Count is sample data.</p>
+            </section>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Prototype pager (replaces Carers UK's own footer, R03) -->
+  <footer class="proto-footer">
+    <div class="container">
+      <nav class="proto-pager" aria-label="Previous and next prototype" data-proto-pager></nav>
+      <p class="wf-meta">Photography © Carers UK</p>
+    </div>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/wireframe.js"></script>
+  <script src="../js/photos.js"></script>
+</body>
+</html>

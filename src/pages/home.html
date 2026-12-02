@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homepage: start where you are – Carers UK prototype 2</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body class="page-home">
+  <!-- @@include header.html -->
+
+  <main id="main">
+    <aside class="proposal" aria-label="About this prototype">
+      <div class="container">
+        <p class="proposal-eyebrow">Prototype 2 · Start where you are</p>
+        <div class="proposal-grid">
+          <div>
+            <h2>What we're proposing</h2>
+            <p>A homepage that starts from the situations people recognise, in their own words: "my mum or dad needs more help", "my partner is ill", "I'm juggling work and helping someone". Each leads to a <a href="situation.html">situation page</a> that says, plainly, that this is caring, and gives three first steps.</p>
+            <p>Underneath sit a list of everyday tasks that count as caring, stories from people who didn't know they were carers, and the campaign that needs support right now. The <a href="search.html">search</a> understands everyday words, so "looking after my mum" finds caring help.</p>
+          </div>
+          <div>
+            <h2>Why</h2>
+            <p>The homepage today leads with a seasonal event banner, then links organised by Carers UK's own structure: Financial support, Practical support, Join us, Policy and research. Someone who doesn't yet call themselves a carer has to recognise the word "carer" before any of it speaks to them.</p>
+            <p>Help and advice opens with Carer's Allowance, PIP and needs assessments. None of the pages we looked at in that section explain who counts as a carer.</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Hero with search and the check (R20) -->
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="wf-placeholder home-hero-img" data-photo="hero">Photograph: carer and the person they look after, 1600 × 600</div>
+      <div class="container">
+        <div class="home-hero-panel">
+          <h1 id="home-title">Looking after someone?</h1>
+          <p>Whether it's your mum, your partner, your child or a neighbour, if you help someone because of their illness, disability or age, you're a carer, and we're here for you.</p>
+          <form class="search-box" action="search.html" role="search" data-typeahead-form>
+            <label for="home-q" class="sr-only">Search Carers UK</label>
+            <div class="ta-wrap">
+              <input type="search" id="home-q" name="q" placeholder="Try &quot;looking after my mum&quot;" autocomplete="off" data-typeahead>
+              <button type="submit" class="btn">Search</button>
+            </div>
+          </form>
+          <a class="btn btn-light" href="am-i-a-carer.html">Am I a carer? Take the 2-minute check</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- Situations (R21) -->
+      <section class="home-sec" aria-labelledby="sit-title">
+        <div class="section-head"><h2 id="sit-title">Start where you are</h2><span class="muted small">Choose what sounds most like you</span></div>
+        <ul class="sit-grid" data-situation-tiles></ul>
+        <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Situations are set in the CMS: an editor can add, reorder or retire one. Each tile opens its own page with "Is this you?", first steps, guides and a story.</p>
+        <p class="wf-note query" data-note="2"><span class="wf-note-label">Open question</span>Which six situations matter most? We've drawn these from the stories and help pages. Helpline data on why people first call would be the best guide.</p>
+      </section>
+
+      <!-- You might be a carer if (R22) -->
+      <section class="home-sec might-be" aria-labelledby="might-title">
+        <div class="might-grid">
+          <div>
+            <h2 id="might-title">You might be a carer if you…</h2>
+            <p>A carer is anyone, of any age, who gives unpaid help to a family member, friend or neighbour who is disabled, ill or older. You don't have to live with them, and it doesn't have to be every day.</p>
+            <a class="btn" href="am-i-a-carer.html">Check in two minutes</a>
+          </div>
+          <ul class="might-list">
+            <li>do their shopping or bring them meals</li>
+            <li>take them to appointments</li>
+            <li>sort out their medication</li>
+            <li>deal with their bills or forms</li>
+            <li>phone or pop round to check they're OK</li>
+            <li>help them wash or get dressed</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Stories (R23) -->
+      <section class="home-sec" aria-labelledby="stories-title">
+        <div class="section-head"><h2 id="stories-title">"I didn't know I was a carer"</h2><a href="#">More carers' stories</a></div>
+        <ul class="story-grid">
+          <li class="story-card"><div class="wf-placeholder" data-photo="laura">Laura and her grandmother</div><div class="story-body"><h3><a href="#">Laura's story</a></h3><p>Laura looked after her grandmother for years before she realised she was a carer.</p></div></li>
+          <li class="story-card"><div class="wf-placeholder" data-photo="anne">Anne</div><div class="story-body"><h3><a href="#">Anne's story</a></h3><p>"It was many years before I accepted that I was a carer." Her GP surgery helped her see it.</p></div></li>
+          <li class="story-card"><div class="wf-placeholder" data-photo="kausar">Kausar with her brothers</div><div class="story-body"><h3><a href="#">Kausar's story</a></h3><p>Kausar cared for her brothers from a young age.</p></div></li>
+        </ul>
+      </section>
+
+      <!-- Help with (existing sections, kept) -->
+      <section class="home-sec" aria-labelledby="help-title">
+        <h2 id="help-title">Help with…</h2>
+        <ul class="help-links">
+          <li><a href="#">Money and benefits</a></li>
+          <li><a href="#">Getting practical support</a></li>
+          <li><a href="#">Your health and wellbeing</a></li>
+          <li><a href="#">Work and caring</a></li>
+          <li><a href="#">Your rights</a></li>
+          <li><a href="#">Support where you live</a></li>
+        </ul>
+        <p class="wf-note" data-note="3"><span class="wf-note-label">Behaviour</span>Same destinations as today's Help and advice menu, relabelled in plain words ("Money and benefits" rather than "Financial support").</p>
+      </section>
+
+      <!-- Campaign band (R24, links to prototype 4) -->
+      <section class="home-sec campaign-band" aria-labelledby="camp-title">
+        <div>
+          <span class="eyebrow">Campaign with us · Happening now</span>
+          <h2 id="camp-title">Put unpaid carers at the heart of the NHS</h2>
+          <p>The Health Bill is at Report stage. Ask your MP to back a duty on the NHS to identify carers.</p>
+        </div>
+        <div class="row"><a class="btn" href="campaign.html">Email your MP</a><a href="campaigns.html">All our campaigns</a></div>
+      </section>
+
+      <section class="home-sec join-band" aria-labelledby="join-title">
+        <h2 id="join-title">Join Carers UK, free</h2>
+        <p>News, advice, our online community Carers Connect, and a say in our campaigns.</p>
+        <a class="btn btn-secondary" href="#">Join us</a>
+      </section>
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/search.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

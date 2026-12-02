@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Situation page – Carers UK prototype 2</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body class="page-situation">
+  <!-- @@include header.html -->
+
+  <main id="main">
+    <aside class="proposal" aria-label="About this page">
+      <div class="container">
+        <p class="proposal-eyebrow">Prototype 2 · Situation page</p>
+        <div class="proposal-grid">
+          <div>
+            <h2>What we're proposing</h2>
+            <p>One template for each situation on the homepage. It describes the situation in the words people use, asks "Is this you?" with a short list to tick, and says plainly that this is caring. Then three first steps, the guides that matter most, and a story from someone in the same position.</p>
+          </div>
+          <div>
+            <h2>Why</h2>
+            <p>The stories Carers UK published for Carers Rights Day all describe the same thing: people saw what they did as being a daughter, a partner, a neighbour. Anne writes that she was sure she wasn't a carer. A page that starts from the relationship, not the label, meets people where they are, and gives search engines a page to show for "looking after my mum".</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="page-head sit-head">
+      <div class="container sit-head-grid">
+        <div>
+          <span class="eyebrow" data-sit-short>Helping a parent</span>
+          <h1 data-sit-label>My mum or dad needs more help</h1>
+          <p class="lead" data-sit-intro></p>
+        </div>
+        <div class="wf-placeholder ratio-4-3" data-photo="situation">Photograph 4:3</div>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- Situation switcher, for review -->
+      <div class="field sit-switch"><label for="sit-pick">Show another situation</label><select id="sit-pick" data-sit-pick></select></div>
+
+      <div class="split">
+        <div>
+          <!-- Is this you? (R21) -->
+          <section class="panel is-this-you" aria-labelledby="iy-title">
+            <h2 id="iy-title">Is this you?</h2>
+            <p class="muted">Tick any that sound familiar.</p>
+            <ul class="tick-list" data-sit-signs></ul>
+            <div class="iy-result" data-iy-result aria-live="polite" hidden>
+              <p><strong>That's caring.</strong> <span data-iy-text></span></p>
+              <a class="btn btn-sm" href="am-i-a-carer.html" data-sit-check>See what it means for you</a>
+            </div>
+            <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Ticking even one item shows the message. Nothing is stored. The button opens the check with the first question already answered.</p>
+          </section>
+
+          <!-- First steps -->
+          <section aria-labelledby="fs-title">
+            <h2 id="fs-title">Three first steps</h2>
+            <ol class="how-list" data-sit-steps></ol>
+          </section>
+
+          <section aria-labelledby="g-title">
+            <h2 id="g-title">Guides for you</h2>
+            <ul class="guide-list" data-sit-guides></ul>
+          </section>
+        </div>
+
+        <aside class="stack">
+          <figure class="panel sit-story">
+            <div class="wf-placeholder ratio-4-3" data-photo="story">Carer's photograph</div>
+            <blockquote data-sit-quote></blockquote>
+            <figcaption><b data-sit-name></b><span class="small muted" data-sit-note></span></figcaption>
+          </figure>
+          <div class="panel surface">
+            <h3 class="h4">Not quite you?</h3>
+            <ul class="hub-links" data-sit-others></ul>
+          </div>
+          <p class="wf-note query" data-note="2"><span class="wf-note-label">Open question</span>Several stories don't have a quote on the site yet. Can the stories team add a one-line pull quote to each, so they can be reused here?</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

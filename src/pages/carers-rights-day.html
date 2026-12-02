@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campaign moments: Carers Rights Day – Carers UK prototype 5</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body class="page-crd">
+  <!-- @@include header.html -->
+
+  <main id="main">
+    <aside class="proposal" aria-label="About this prototype">
+      <div class="container">
+        <p class="proposal-eyebrow">Prototype 5 · Campaign moments</p>
+        <div class="proposal-grid">
+          <div>
+            <h2>What we're proposing</h2>
+            <p>A template for awareness days and weeks (Carers Rights Day, Carers Week) that changes with the calendar. Before the day it helps people plan and register an activity. On the day it shows what's happening and how to join in. Afterwards it thanks people, shows what was achieved, and asks them to sign up for next time.</p>
+            <p>Two tools sit inside it all year: a resources library that filters by nation, language and type and shows what's in each download, and a register of activities, so supporters can see each other and Carers UK can count the reach.</p>
+          </div>
+          <div>
+            <h2>Why</h2>
+            <p>The Carers Rights Day pages are written for the run-up and nothing changes them afterwards. The resources page has four "Download here" links that don't say what's in each file, how big it is or which nation it's for. Its intro still says new resources will be added "in the the run up", and the graphics are described as "'Some you know is a carers - but do they know it yet?'".</p>
+            <p>There's no way to tell Carers UK about an activity, so the reach of the day can't be shown back to supporters.</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Phase switch, for review (R50) -->
+    <div class="phase-bar">
+      <div class="container row">
+        <span class="small"><b>Show the page as it looks</b></span>
+        <div class="seg" role="group" aria-label="Campaign phase" data-phase-switch>
+          <button type="button" aria-pressed="false" data-v="before">Before the day</button>
+          <button type="button" aria-pressed="false" data-v="day">On the day</button>
+          <button type="button" aria-pressed="true" data-v="after">After the day</button>
+        </div>
+        <span class="small muted">Today it would show "After"</span>
+      </div>
+    </div>
+
+    <section class="crd-hero">
+      <div class="wf-placeholder crd-hero-img" data-photo="crd">Carers Rights Day campaign image</div>
+      <div class="container">
+        <div class="crd-hero-panel">
+          <span class="badge solid" data-phase-badge>19 November 2026</span>
+          <h1>Someone you know is a carer. Do they know it yet?</h1>
+          <!-- Before -->
+          <div data-phase="before" hidden>
+            <p class="lead">Carers Rights Day is on Thursday 19 November. Help people recognise sooner that they're a carer.</p>
+            <div class="countdown" data-countdown><b>16</b> days to go</div>
+            <div class="row"><a class="btn btn-light" href="#register">Register your activity</a><a class="btn btn-ghost" href="#resources">Get the resources</a></div>
+          </div>
+          <!-- On the day -->
+          <div data-phase="day" hidden>
+            <p class="lead">It's Carers Rights Day. <b data-activity-total>0</b> activities are happening across the UK today.</p>
+            <div class="row"><a class="btn btn-light" href="spot-a-carer.html">Send someone a message</a><a class="btn btn-ghost" href="#activities">See what's on</a></div>
+          </div>
+          <!-- After -->
+          <div data-phase="after">
+            <p class="lead">Thank you. Carers Rights Day 2026 helped people across the UK recognise they're carers.</p>
+            <div class="row"><a class="btn btn-light" href="#next">Get ready for next year</a><a class="btn btn-ghost" href="#report">Read the report</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- Results, after only (R51) -->
+      <section class="camp-sec" data-phase="after" aria-labelledby="ach-title">
+        <h2 id="ach-title">What happened</h2>
+        <div class="stat-row">
+          <div class="stat"><b data-activity-total-2>0</b><span>activities registered</span></div>
+          <div class="stat"><b>[n]</b><span>checks taken on the day</span></div>
+          <div class="stat"><b>[n]</b><span>messages sent to friends</span></div>
+          <div class="stat"><b>[n]</b><span>new carer-aware organisations</span></div>
+        </div>
+        <p class="small muted">Figures would come from the activity register, the check and the pledge. Shown as placeholders.</p>
+      </section>
+
+      <!-- Report (always) -->
+      <section id="report" class="camp-sec report-band" aria-labelledby="rep-title">
+        <div class="wf-placeholder ratio-4-3" data-photo="report">Report cover</div>
+        <div>
+          <span class="eyebrow">New research</span>
+          <h2 id="rep-title">Identifying unpaid carers: opportunities for recognition and support</h2>
+          <ul class="facts-list">
+            <li><b>47%</b> of carers say their local authority is not aware of their caring</li>
+            <li><b>32%</b> say their GP is not aware they're a carer</li>
+            <li><b>27%</b> of working carers don't know the benefits of telling their employer</li>
+          </ul>
+          <div class="row"><a class="btn" href="#">Read the report</a><a href="#">Short summary</a></div>
+        </div>
+      </section>
+
+      <!-- Spread the word (before and day) -->
+      <section class="camp-sec" data-phase="before day" hidden aria-labelledby="spread-title">
+        <h2 id="spread-title">Three ways to take part</h2>
+        <ol class="ways">
+          <li class="panel"><h3>Tell one person</h3><p>Send a friend a short message with the two-minute check.</p><a href="spot-a-carer.html">Write a message</a></li>
+          <li class="panel"><h3>Run an activity</h3><p>A stand, a talk, a coffee morning. Register it so people can find it.</p><a href="#register">Register an activity</a></li>
+          <li class="panel"><h3>Talk to your MP</h3><p>Invite them to your activity or ask them to back better identification.</p><a href="campaign.html">Email your MP</a></li>
+        </ol>
+      </section>
+
+      <!-- Resources library (R52–R53) -->
+      <section id="resources" class="camp-sec" aria-labelledby="res-title">
+        <div class="section-head"><h2 id="res-title">Resources</h2><span class="small muted">Free to use. Please don't change them.</span></div>
+        <div class="res-filters">
+          <div class="field"><label for="rf-nation">Nation</label><select id="rf-nation" data-rf="nation"><option value="">All nations</option><option>England</option><option>Scotland</option><option>Wales</option><option>Northern Ireland</option></select></div>
+          <div class="field"><label for="rf-lang">Language</label><select id="rf-lang" data-rf="lang"><option value="">English or Welsh</option><option>English</option><option>Welsh</option></select></div>
+          <div class="chip-set" data-rf-type></div>
+        </div>
+        <p class="result-count" aria-live="polite"><strong data-res-count></strong></p>
+        <ul class="res-grid" data-res-grid></ul>
+        <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>Choosing a nation keeps UK-wide resources and the ones made for that nation. Welsh shows only resources with a Welsh version. Preview opens the first page; Download gives the file at the size shown.</p>
+      </section>
+
+      <!-- Activity register (R54–R55) -->
+      <section id="activities" class="camp-sec" aria-labelledby="act-title2">
+        <div class="section-head"><h2 id="act-title2">What's happening</h2><span class="small" aria-live="polite"><b data-activity-total-3>0</b> activities registered</span></div>
+        <div class="act-layout">
+          <div class="wf-placeholder act-map" aria-label="Map of activities">Map of the UK with a pin for each activity</div>
+          <div>
+            <div class="field"><label for="af-nation">Show</label><select id="af-nation" data-af-nation><option value="">Everywhere</option><option>England</option><option>Scotland</option><option>Wales</option><option>Northern Ireland</option></select></div>
+            <ul class="act-list" data-act-list></ul>
+          </div>
+        </div>
+
+        <div id="register" class="panel register" data-phase="before day after">
+          <h3 data-register-title>Register your activity</h3>
+          <form data-register-form novalidate>
+            <div class="form-grid">
+              <div class="field"><label for="r-org">Organisation or group <span class="req">*</span></label><input type="text" id="r-org" required data-error="Please tell us who's running it."></div>
+              <div class="field"><label for="r-what">What are you doing? <span class="req">*</span></label><select id="r-what" required data-error="Please choose a type of activity."><option value="">Choose…</option><option>Information stand</option><option>Drop-in advice session</option><option>Talk or webinar</option><option>Coffee morning</option><option>Carers' health check day</option><option>Social media</option></select></div>
+              <div class="field"><label for="r-town">Town or city <span class="req">*</span></label><input type="text" id="r-town" required data-error="Please tell us where."></div>
+              <div class="field"><label for="r-nation">Nation</label><select id="r-nation"><option>England</option><option>Scotland</option><option>Wales</option><option>Northern Ireland</option></select></div>
+              <div class="field"><label for="r-format">Format</label><select id="r-format"><option>In person</option><option>Online</option></select></div>
+              <div class="field"><label for="r-email">Email <span class="req">*</span></label><input type="email" id="r-email" required data-error="Please enter an email address."></div>
+            </div>
+            <label class="check"><input type="checkbox" checked> Show it on the map so people can come along</label>
+            <button type="submit" class="btn">Register</button>
+          </form>
+          <p class="wf-note" data-note="2"><span class="wf-note-label">Behaviour</span>A registered activity appears in the list straight away and the counts update. In the live version it would go to Carers UK for a quick check first.</p>
+        </div>
+      </section>
+
+      <!-- Stories -->
+      <section class="camp-sec" aria-labelledby="crd-stories">
+        <h2 id="crd-stories">The moment they recognised it</h2>
+        <ul class="story-grid">
+          <li class="story-card"><div class="wf-placeholder" data-photo="anne">Anne</div><div class="story-body"><h3><a href="#">Anne's story</a></h3><p>A gentle letter from her GP surgery.</p></div></li>
+          <li class="story-card"><div class="wf-placeholder" data-photo="bamidele">Bamidele</div><div class="story-body"><h3><a href="#">Bamidele's story</a></h3><p>[One line from Bamidele's story]</p></div></li>
+          <li class="story-card"><div class="wf-placeholder" data-photo="rachel">Rachel</div><div class="story-body"><h3><a href="#">Rachel's story</a></h3><p>[One line from Rachel's story]</p></div></li>
+        </ul>
+      </section>
+
+      <!-- Next year, after only (R56) -->
+      <section id="next" class="panel signup-band" data-phase="after" aria-labelledby="next-title">
+        <div><h2 id="next-title">Carers Rights Day 2027</h2><p>Be first to get the theme and resources. We'll also remind you about Carers Week in June.</p></div>
+        <form data-confirm="next-done" id="next-form" class="signup-form">
+          <div class="field"><label for="n-email">Email <span class="req">*</span></label><input type="email" id="n-email" required data-error="Please enter an email address."></div>
+          <button type="submit" class="btn">Remind me</button>
+        </form>
+        <div class="confirm" id="next-done" hidden><h3>We'll be in touch</h3><p>You'll hear from us when the 2027 resources are ready.</p></div>
+      </section>
+      <p class="wf-note query" data-note="3"><span class="wf-note-label">Open question</span>Should Carers Week use this template on carersuk.org, or keep its own site? The template would work for both.</p>
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

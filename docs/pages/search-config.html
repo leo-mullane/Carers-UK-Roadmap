@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How search is configured – Carers UK prototype 2</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/theme.css">
+</head>
+<body class="page-config">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Prototype navigator (replaces Carers UK's own header, navigation and breadcrumbs, R01) -->
+  <header class="sticky site-header proto-nav">
+    <!-- Two tabs: the five big improvements and the quick wins (R08) -->
+    <div class="proto-tabs">
+      <div class="container">
+        <nav aria-label="Prototype sets">
+          <a href="../index.html" data-tab-link="big">Big improvements</a>
+          <a href="../quick-wins.html" data-tab-link="qw">Quick wins</a>
+        </nav>
+      </div>
+    </div>
+    <div class="container proto-nav-row">
+      <a class="proto-home" href="../index.html" aria-label="Carers UK prototypes, overview"><span class="proto-logo" aria-hidden="true"></span>carers<b>uk</b> <span>prototypes</span></a>
+      <nav aria-label="Prototypes" data-set="big">
+        <ul class="proto-links">
+          <li><a href="../index.html" data-proto="index">Overview</a></li>
+          <li><a href="../pages/am-i-a-carer.html" data-proto="am-i-a-carer"><span class="n">1</span> Am I a carer?</a></li>
+          <li><a href="../pages/home.html" data-proto="home"><span class="n">2</span> Start here</a></li>
+          <li class="sub"><a href="../pages/situation.html" data-proto="situation">Situation</a></li>
+          <li class="sub"><a href="../pages/search.html" data-proto="search search-config">Search</a></li>
+          <li><a href="../pages/spot-a-carer.html" data-proto="spot-a-carer"><span class="n">3</span> Spot a carer</a></li>
+          <li><a href="../pages/campaigns.html" data-proto="campaigns"><span class="n">4</span> Campaigns</a></li>
+          <li class="sub"><a href="../pages/campaign.html" data-proto="campaign">Campaign</a></li>
+          <li><a href="../pages/carers-rights-day.html" data-proto="carers-rights-day"><span class="n">5</span> Campaign days</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Quick wins" data-set="qw" hidden>
+        <ul class="proto-links">
+          <li><a href="../quick-wins.html" data-proto="quick-wins">Overview</a></li>
+          <li class="qw-jump-li"><label class="qw-jump"><span>Quick win</span><select data-qw-jump aria-label="Go to a quick win"></select></label></li>
+        </ul>
+        <ul class="qw-seq" hidden>
+          <li><a href="../pages/qw-01.html" data-proto="qw-01">QW1 Who is a carer?</a></li>
+          <li><a href="../pages/qw-02.html" data-proto="qw-02">QW2 You might be a carer</a></li>
+          <li><a href="../pages/qw-03.html" data-proto="qw-03">QW3 Recognition stories</a></li>
+          <li><a href="../pages/qw-04.html" data-proto="qw-04">QW4 Tell your GP</a></li>
+          <li><a href="../pages/qw-05.html" data-proto="qw-05">QW5 Share the message</a></li>
+          <li><a href="../pages/qw-06.html" data-proto="qw-06">QW6 One result per page</a></li>
+          <li><a href="../pages/qw-07.html" data-proto="qw-07">QW7 Everyday words</a></li>
+          <li><a href="../pages/qw-08.html" data-proto="qw-08">QW8 Campaign status</a></li>
+          <li><a href="../pages/qw-09.html" data-proto="qw-09">QW9 What you can do</a></li>
+          <li><a href="../pages/qw-10.html" data-proto="qw-10">QW10 Email your MP</a></li>
+          <li><a href="../pages/qw-11.html" data-proto="qw-11">QW11 Organisation sign-up</a></li>
+          <li><a href="../pages/qw-12.html" data-proto="qw-12">QW12 Short sign-up</a></li>
+          <li><a href="../pages/qw-13.html" data-proto="qw-13">QW13 Downloads explained</a></li>
+          <li><a href="../pages/qw-14.html" data-proto="qw-14">QW14 Better sharing</a></li>
+          <li><a href="../pages/qw-15.html" data-proto="qw-15">QW15 Shorter join</a></li>
+          <li><a href="../pages/qw-16.html" data-proto="qw-16">QW16 Two carer numbers</a></li>
+          <li><a href="../pages/qw-17.html" data-proto="qw-17">QW17 Tidy-ups</a></li>
+
+        </ul>
+      </nav>
+      <!-- Notes switch (R02) -->
+      <button type="button" class="notes-toggle" role="switch" aria-checked="false" data-notes-toggle>
+        <span class="notes-track" aria-hidden="true"><span class="notes-thumb"></span></span>
+        <span class="notes-label">Notes off</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
+        <span class="eyebrow">Prototype 2 · Search</span>
+        <h1>How search is configured</h1>
+        <p>Everything below is read live from the settings the search engine uses. Changing how search behaves means editing these, not the code. <a href="search.html">Back to search</a></p>
+      </div>
+    </div>
+    <div class="container">
+      <div class="cfg-grid" data-config></div>
+    </div>
+  </main>
+  <!-- Prototype pager (replaces Carers UK's own footer, R03) -->
+  <footer class="proto-footer">
+    <div class="container">
+      <nav class="proto-pager" aria-label="Previous and next prototype" data-proto-pager></nav>
+      <p class="wf-meta">Photography © Carers UK</p>
+    </div>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/wireframe.js"></script>
+  <script src="../js/search.js"></script>
+</body>
+</html>

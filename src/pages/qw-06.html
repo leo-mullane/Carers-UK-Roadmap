@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QW6 Show each page once in search, not once per nation – Carers UK quick win</title>
+  <link rel="stylesheet" href="~/css/base.css">
+  <link rel="stylesheet" href="~/css/components.css">
+  <link rel="stylesheet" href="~/css/theme.css">
+</head>
+<body class="qw-page">
+  <!-- @@include header.html -->
+
+  <main id="main">
+    <aside class="proposal" aria-label="About this quick win">
+      <div class="container">
+        <p class="proposal-eyebrow">Quick win 6 of 17 · Show each page once in search, not once per nation</p>
+        <div class="proposal-grid">
+          <div><h2>What we're proposing</h2><p>Group the four nation copies of a page into one search result, labelled with where it applies. Visitors who've chosen a nation (the site already asks, in the header) see that nation's version when they click.</p></div>
+          <div><h2>Why</h2><p>Searching "looking after my mum" on the live site lists "Looking after yourself", "Looking after your body" and "Looking after someone guide" four times each, once for UK, Northern Ireland, Scotland and Wales. Twelve of the first twenty results are the same three pages.</p></div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="container">
+      <!-- QW6, idea 12 -->
+      <div class="page-head qw-head"><span class="eyebrow">Quick win 6</span><h1>Show each page once in search, not once per nation</h1><p>One result per page, labelled with the nations it covers.</p></div>
+      <p class="qw-try"><strong>Try:</strong> Choose Wales and see which results change.</p>
+      <div class="qw-compare"><section class="qw-pane qw-today" aria-label="Today"><p class="qw-label">Today</p><ul class="qw-results"><li>Looking after yourself<small>UK</small></li><li>Looking after your body<small>UK</small></li><li>Looking after someone guide<small>UK</small></li><li>Looking after yourself<small>Northern Ireland</small></li><li>Looking after your body<small>Northern Ireland</small></li><li>Looking after someone guide<small>Northern Ireland</small></li><li>Looking after yourself<small>Scotland</small></li><li>Looking after your body<small>Scotland</small></li><li>Looking after someone guide<small>Scotland</small></li><li>Looking after yourself<small>Wales</small></li><li>Looking after your body<small>Wales</small></li><li>Looking after someone guide<small>Wales</small></li></ul></section><section class="qw-pane qw-proposed" aria-label="Proposed"><p class="qw-label">Proposed</p><div data-qw="dedupe"><div class="field"><label for="qw-nat">Showing pages for</label><select id="qw-nat" data-dedupe-nation><option>UK</option><option>England</option><option>Northern Ireland</option><option>Scotland</option><option>Wales</option></select></div><ul class="qw-results" data-dedupe-list></ul></div></section></div>
+      <p class="wf-note" data-note="1"><span class="wf-note-label">Behaviour</span>If a page has a version for the chosen nation, the result links to it; otherwise to the UK page.</p>
+    </div>
+  </main>
+
+  <!-- @@include footer.html -->
+  <script src="~/js/data.js"></script>
+  <script src="~/js/wireframe.js"></script>
+  <script src="~/js/quickwins.js"></script>
+  <script src="~/js/photos.js"></script>
+</body>
+</html>

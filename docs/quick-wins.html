@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carers UK prototypes – quick wins</title>
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/theme.css">
+</head>
+<body class="hub">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Prototype navigator (replaces Carers UK's own header, navigation and breadcrumbs, R01) -->
+  <header class="sticky site-header proto-nav">
+    <!-- Two tabs: the five big improvements and the quick wins (R08) -->
+    <div class="proto-tabs">
+      <div class="container">
+        <nav aria-label="Prototype sets">
+          <a href="./index.html" data-tab-link="big">Big improvements</a>
+          <a href="./quick-wins.html" data-tab-link="qw">Quick wins</a>
+        </nav>
+      </div>
+    </div>
+    <div class="container proto-nav-row">
+      <a class="proto-home" href="./index.html" aria-label="Carers UK prototypes, overview"><span class="proto-logo" aria-hidden="true"></span>carers<b>uk</b> <span>prototypes</span></a>
+      <nav aria-label="Prototypes" data-set="big">
+        <ul class="proto-links">
+          <li><a href="./index.html" data-proto="index">Overview</a></li>
+          <li><a href="./pages/am-i-a-carer.html" data-proto="am-i-a-carer"><span class="n">1</span> Am I a carer?</a></li>
+          <li><a href="./pages/home.html" data-proto="home"><span class="n">2</span> Start here</a></li>
+          <li class="sub"><a href="./pages/situation.html" data-proto="situation">Situation</a></li>
+          <li class="sub"><a href="./pages/search.html" data-proto="search search-config">Search</a></li>
+          <li><a href="./pages/spot-a-carer.html" data-proto="spot-a-carer"><span class="n">3</span> Spot a carer</a></li>
+          <li><a href="./pages/campaigns.html" data-proto="campaigns"><span class="n">4</span> Campaigns</a></li>
+          <li class="sub"><a href="./pages/campaign.html" data-proto="campaign">Campaign</a></li>
+          <li><a href="./pages/carers-rights-day.html" data-proto="carers-rights-day"><span class="n">5</span> Campaign days</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Quick wins" data-set="qw" hidden>
+        <ul class="proto-links">
+          <li><a href="./quick-wins.html" data-proto="quick-wins">Overview</a></li>
+          <li class="qw-jump-li"><label class="qw-jump"><span>Quick win</span><select data-qw-jump aria-label="Go to a quick win"></select></label></li>
+        </ul>
+        <ul class="qw-seq" hidden>
+          <li><a href="./pages/qw-01.html" data-proto="qw-01">QW1 Who is a carer?</a></li>
+          <li><a href="./pages/qw-02.html" data-proto="qw-02">QW2 You might be a carer</a></li>
+          <li><a href="./pages/qw-03.html" data-proto="qw-03">QW3 Recognition stories</a></li>
+          <li><a href="./pages/qw-04.html" data-proto="qw-04">QW4 Tell your GP</a></li>
+          <li><a href="./pages/qw-05.html" data-proto="qw-05">QW5 Share the message</a></li>
+          <li><a href="./pages/qw-06.html" data-proto="qw-06">QW6 One result per page</a></li>
+          <li><a href="./pages/qw-07.html" data-proto="qw-07">QW7 Everyday words</a></li>
+          <li><a href="./pages/qw-08.html" data-proto="qw-08">QW8 Campaign status</a></li>
+          <li><a href="./pages/qw-09.html" data-proto="qw-09">QW9 What you can do</a></li>
+          <li><a href="./pages/qw-10.html" data-proto="qw-10">QW10 Email your MP</a></li>
+          <li><a href="./pages/qw-11.html" data-proto="qw-11">QW11 Organisation sign-up</a></li>
+          <li><a href="./pages/qw-12.html" data-proto="qw-12">QW12 Short sign-up</a></li>
+          <li><a href="./pages/qw-13.html" data-proto="qw-13">QW13 Downloads explained</a></li>
+          <li><a href="./pages/qw-14.html" data-proto="qw-14">QW14 Better sharing</a></li>
+          <li><a href="./pages/qw-15.html" data-proto="qw-15">QW15 Shorter join</a></li>
+          <li><a href="./pages/qw-16.html" data-proto="qw-16">QW16 Two carer numbers</a></li>
+          <li><a href="./pages/qw-17.html" data-proto="qw-17">QW17 Tidy-ups</a></li>
+
+        </ul>
+      </nav>
+      <!-- Notes switch (R02) -->
+      <button type="button" class="notes-toggle" role="switch" aria-checked="false" data-notes-toggle>
+        <span class="notes-track" aria-hidden="true"><span class="notes-thumb"></span></span>
+        <span class="notes-label">Notes off</span>
+      </button>
+    </div>
+  </header>
+
+
+  <!-- Quick wins overview (R08) -->
+  <div class="hub-hero">
+    <div class="container">
+      <div class="hub-brand"><span class="hub-logo"><span class="proto-logo" aria-hidden="true"></span>carers<b>uk</b></span></div>
+      <h1>17 quick wins for the Carers UK website</h1>
+      <p class="lead">Smaller changes that can each be made on their own, without any of the five big improvements. Each has its own page showing just that change, with today's version beside the proposed one where a comparison helps.</p>
+    </div>
+  </div>
+
+  <main id="main">
+    <div class="container">
+      <section class="qw-theme" aria-labelledby="t-rec"><h2 class="hub-h2" id="t-rec">Recognising you're a carer</h2><ol class="qw-cards"><li class="qw-card"><span class="qw-num">QW1</span><h3><a href="./pages/qw-01.html">Say who counts as a carer on the homepage</a></h3><p>Put the definition, in plain words, where people first land.</p><p class="proto-try"><strong>Try:</strong> Compare where the definition is today with the proposed homepage, then open "Who is a carer?".</p><a class="btn btn-secondary btn-sm" href="./pages/qw-01.html">Open</a></li><li class="qw-card"><span class="qw-num">QW2</span><h3><a href="./pages/qw-02.html">A "you might be a carer" box on help pages</a></h3><p>A short, dismissible box on key help pages for people who don't yet use the word.</p><p class="proto-try"><strong>Try:</strong> Open the list, then close the box.</p><a class="btn btn-secondary btn-sm" href="./pages/qw-02.html">Open</a></li><li class="qw-card"><span class="qw-num">QW3</span><h3><a href="./pages/qw-03.html">Group the "I didn't know I was a carer" stories</a></h3><p>Tag the stories about recognising you're a carer, and show them together.</p><p class="proto-try"><strong>Try:</strong> Filter the stories to "Recognising it".</p><a class="btn btn-secondary btn-sm" href="./pages/qw-03.html">Open</a></li><li class="qw-card"><span class="qw-num">QW4</span><h3><a href="./pages/qw-04.html">A letter to tell your GP practice you're a carer</a></h3><p>Fill in three boxes and get a ready-to-send letter.</p><p class="proto-try"><strong>Try:</strong> Fill in the three boxes and watch the letter write itself.</p><a class="btn btn-secondary btn-sm" href="./pages/qw-04.html">Open</a></li><li class="qw-card"><span class="qw-num">QW5</span><h3><a href="./pages/qw-05.html">Share "Someone you know is a carer"</a></h3><p>One tap to send a friend the message, with a link to the help.</p><p class="proto-try"><strong>Try:</strong> Choose WhatsApp, then Email, and look at the message that would be sent.</p><a class="btn btn-secondary btn-sm" href="./pages/qw-05.html">Open</a></li></ol></section><section class="qw-theme" aria-labelledby="t-search"><h2 class="hub-h2" id="t-search">Search</h2><ol class="qw-cards"><li class="qw-card"><span class="qw-num">QW6</span><h3><a href="./pages/qw-06.html">Show each page once in search, not once per nation</a></h3><p>One result per page, labelled with the nations it covers.</p><p class="proto-try"><strong>Try:</strong> Choose Wales and see which results change.</p><a class="btn btn-secondary btn-sm" href="./pages/qw-06.html">Open</a></li><li class="qw-card"><span class="qw-num">QW7</span><h3><a href="./pages/qw-07.html">Search that understands everyday words</a></h3><p>"Mum", "respite" and "looking after" find the right help.</p><p class="proto-try"><strong>Try:</strong> Search "looking after my mum", then "respite".</p><a class="btn btn-secondary btn-sm" href="./pages/qw-07.html">Open</a></li></ol></section><section class="qw-theme" aria-labelledby="t-camp"><h2 class="hub-h2" id="t-camp">Campaigns</h2><ol class="qw-cards"><li class="qw-card"><span class="qw-num">QW8</span><h3><a href="./pages/qw-08.html">Live, coming up and finished labels on campaigns</a></h3><p>Each campaign says whether it's live, and the page stops talking about past dates as future.</p><p class="proto-try"><strong>Try:</strong> Filter to Live, then to Finished.</p><a class="btn btn-secondary btn-sm" href="./pages/qw-08.html">Open</a></li><li class="qw-card"><span class="qw-num">QW9</span><h3><a href="./pages/qw-09.html">A "What you can do" box on every campaign page</a></h3><p>Every campaign ends with actions anyone can take, not only an email address.</p><p class="proto-try"><strong>Try:</strong> Click each action.</p><a class="btn btn-secondary btn-sm" href="./pages/qw-09.html">Open</a></li><li class="qw-card"><span class="qw-num">QW10</span><h3><a href="./pages/qw-10.html">Email your MP from the campaign page</a></h3><p>Postcode, a few words of your own, send.</p><p class="proto-try"><strong>Try:</strong> Enter SE1, add a sentence of your own, and send.</p><a class="btn btn-secondary btn-sm" href="./pages/qw-10.html">Open</a></li><li class="qw-card"><span class="qw-num">QW11</span><h3><a href="./pages/qw-11.html">Organisations sign up on the site, not in a survey tool</a></h3><p>A short form on the campaign page, and the supporters list updates.</p><p class="proto-try"><strong>Try:</strong> Add an organisation and see it appear in the list.</p><a class="btn btn-secondary btn-sm" href="./pages/qw-11.html">Open</a></li><li class="qw-card"><span class="qw-num">QW12</span><h3><a href="./pages/qw-12.html">Campaign updates in three fields</a></h3><p>Name, email and an optional postcode, in the page rather than an embedded form.</p><p class="proto-try"><strong>Try:</strong> Sign up, leaving the postcode empty.</p><a class="btn btn-secondary btn-sm" href="./pages/qw-12.html">Open</a></li><li class="qw-card"><span class="qw-num">QW13</span><h3><a href="./pages/qw-13.html">Say what's in each download</a></h3><p>Format, size, nation and language on every resource, with a preview.</p><p class="proto-try"><strong>Try:</strong> Open a preview.</p><a class="btn btn-secondary btn-sm" href="./pages/qw-13.html">Open</a></li><li class="qw-card"><span class="qw-num">QW14</span><h3><a href="./pages/qw-14.html">Share buttons that share properly</a></h3><p>Add WhatsApp and copy link, and send a title with the link.</p><p class="proto-try"><strong>Try:</strong> Click each button to see what would be shared.</p><a class="btn btn-secondary btn-sm" href="./pages/qw-14.html">Open</a></li></ol></section><section class="qw-theme" aria-labelledby="t-house"><h2 class="hub-h2" id="t-house">Joining and housekeeping</h2><ol class="qw-cards"><li class="qw-card"><span class="qw-num">QW15</span><h3><a href="./pages/qw-15.html">Join in four fields, set up the forum later</a></h3><p>Name, email, caring role and nation first. Forum account and address afterwards.</p><p class="proto-try"><strong>Try:</strong> Join with four fields, then look at the optional next step.</p><a class="btn btn-secondary btn-sm" href="./pages/qw-15.html">Open</a></li><li class="qw-card"><span class="qw-num">QW16</span><h3><a href="./pages/qw-16.html">Explain the two numbers for carers</a></h3><p>5.8 million and 11.9 million, side by side, with what each measures.</p><p class="proto-try"><strong>Try:</strong> Open "Why are there two numbers?".</p><a class="btn btn-secondary btn-sm" href="./pages/qw-16.html">Open</a></li><li class="qw-card"><span class="qw-num">QW17</span><h3><a href="./pages/qw-17.html">Small fixes we spotted</a></h3><p>Typos, a split link, an out-of-date reference and a volunteer link that goes through an email security service.</p><p class="proto-try"><strong>Try:</strong> Tick each fix as you check it.</p><a class="btn btn-secondary btn-sm" href="./pages/qw-17.html">Open</a></li></ol></section>
+      <section class="hub-notes" aria-labelledby="review-title">
+        <div>
+          <h2 class="hub-h2" id="review-title">How to review</h2>
+          <ul>
+            <li>"Today" is rebuilt from what we saw on the live site; "Proposed" is the change. Everything else is kept the same, so the difference is the change itself.</li>
+            <li>Use <strong>Quick win</strong> in the bar at the top to jump to any of them, or the previous and next links at the foot of each page.</li>
+            <li>Switch <strong>Notes on</strong> to see what each quick win proposes and why, with notes on behaviour (yellow) and open questions for Carers UK (red).</li>
+            <li>Several quick wins also appear inside the five <a href="./index.html">big improvements</a>. Here each one stands alone, so they can be chosen separately.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Prototype pager (replaces Carers UK's own footer, R03) -->
+  <footer class="proto-footer">
+    <div class="container">
+      <nav class="proto-pager" aria-label="Previous and next prototype" data-proto-pager></nav>
+      <p class="wf-meta">Photography © Carers UK</p>
+    </div>
+  </footer>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/wireframe.js"></script>
+  <script src="./js/photos.js"></script>
+</body>
+</html>
